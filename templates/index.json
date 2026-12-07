@@ -35,8 +35,8 @@
           "name": "koç university alumni-community event 2026",
           "settings": {
             "image": "shopify://shop_images/koc_alternatif_1.jpg",
-            "event": "community event",
-            "city": "koç alumni",
+            "event": "community event-koç alumni",
+            "city": "istanbul",
             "year": "2026"
           }
         },
