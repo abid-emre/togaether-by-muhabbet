@@ -79,9 +79,10 @@
         "slide_4": {
           "type": "slide",
           "settings": {
-            "event": "pause play and connect",
-            "city": "barcelona",
-            "year": "2026"
+            "image": "shopify://shop_images/soho_house.jpg",
+            "event": "member mixer, soho house",
+            "city": "istanbul",
+            "year": "2023"
           }
         },
         "ig_1": {
