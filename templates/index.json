@@ -70,9 +70,10 @@
         "slide_hj7zJj": {
           "type": "slide",
           "settings": {
-            "event": "artistic expression",
-            "city": "izmir",
-            "year": "2026"
+            "image": "shopify://shop_images/omnicom.png",
+            "event": "corporate event,omnicom",
+            "city": "amsterdam",
+            "year": "2024"
           }
         },
         "slide_4": {
