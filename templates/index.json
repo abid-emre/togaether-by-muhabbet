@@ -375,6 +375,7 @@
       "type": "tg-host",
       "settings": {
         "anchor": "host",
+        "image": "shopify://shop_images/jamie.jpg",
         "kicker": "the host",
         "heading": "facilitating connection.",
         "quote": "<p>I hold the space so everyone else can simply arrive. The rest happens between the people in the room.</p>",
