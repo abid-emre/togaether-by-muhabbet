@@ -444,6 +444,7 @@
         "logo_6": {
           "type": "logo",
           "settings": {
+            "image": "shopify://shop_images/Claude-Logo.png",
             "name": "partner",
             "link": ""
           }
