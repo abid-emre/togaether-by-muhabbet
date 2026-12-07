@@ -52,8 +52,9 @@
         "slide_2": {
           "type": "slide",
           "settings": {
-            "event": "community gathering",
-            "city": "kazdağları",
+            "image": "shopify://shop_images/justwork_alternatif_1.jpg",
+            "event": "corporate event-justwork,istanbul",
+            "city": "istanbul",
             "year": "2026"
           }
         },
