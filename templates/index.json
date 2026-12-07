@@ -404,13 +404,15 @@
         "logo_1": {
           "type": "logo",
           "settings": {
-            "name": "partner",
+            "image": "shopify://shop_images/images.png",
+            "name": "omnicom",
             "link": ""
           }
         },
         "logo_2": {
           "type": "logo",
           "settings": {
+            "image": "shopify://shop_images/001-nike-logos-swoosh-black.jpg",
             "name": "partner",
             "link": ""
           }
@@ -418,6 +420,7 @@
         "logo_3": {
           "type": "logo",
           "settings": {
+            "image": "shopify://shop_images/Adsiz_tasarim-2.jpg",
             "name": "partner",
             "link": ""
           }
@@ -425,6 +428,7 @@
         "logo_4": {
           "type": "logo",
           "settings": {
+            "image": "shopify://shop_images/images_1.png",
             "name": "partner",
             "link": ""
           }
@@ -432,6 +436,7 @@
         "logo_5": {
           "type": "logo",
           "settings": {
+            "image": "shopify://shop_images/images_2.png",
             "name": "partner",
             "link": ""
           }
