@@ -13,6 +13,7 @@
       "type": "tg-hero",
       "settings": {
         "image": "shopify://shop_images/claude_communnity_house_alternatif_3.jpg",
+        "mobile_image": "shopify://shop_images/7aa93d20-b297-4986-a57f-c718ea7fbd06.jpg",
         "overlay": 35,
         "height": "large",
         "heading_line_1": "come as you are.",
