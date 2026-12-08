@@ -84,30 +84,6 @@
             "city": "istanbul",
             "year": "2023"
           }
-        },
-        "ig_1": {
-          "type": "ig_tile",
-          "settings": {
-            "link": ""
-          }
-        },
-        "ig_2": {
-          "type": "ig_tile",
-          "settings": {
-            "link": ""
-          }
-        },
-        "ig_3": {
-          "type": "ig_tile",
-          "settings": {
-            "link": ""
-          }
-        },
-        "ig_4": {
-          "type": "ig_tile",
-          "settings": {
-            "link": ""
-          }
         }
       },
       "block_order": [
@@ -116,11 +92,7 @@
         "slide_2",
         "slide_3",
         "slide_hj7zJj",
-        "slide_4",
-        "ig_1",
-        "ig_2",
-        "ig_3",
-        "ig_4"
+        "slide_4"
       ],
       "settings": {
         "anchor": "memory-room",
@@ -226,6 +198,33 @@
         "intro": "<p>Every circle follows the same gentle rhythm, so strangers can settle in and meet each other for real.</p>",
         "surface": false
       }
+    },
+    "17967383555a7f362c": {
+      "type": "apps",
+      "blocks": {
+        "instafeed_app_block_dqe8qz": {
+          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
+          "settings": {
+            "title": "",
+            "title_color": "",
+            "title_size_v2": 0,
+            "alignment": "center",
+            "instafeed_margin_top": 0,
+            "instafeed_margin_bottom": 0,
+            "instafeed_margin_sides": 0,
+            "show_instagram_link": false,
+            "link_alignment": "left",
+            "link_color": "#000000",
+            "background_color": "",
+            "feed_id": "",
+            "html_area": ""
+          }
+        }
+      },
+      "block_order": [
+        "instafeed_app_block_dqe8qz"
+      ],
+      "settings": {}
     },
     "stats": {
       "type": "tg-stats",
@@ -512,6 +511,7 @@
   "order": [
     "hero",
     "memory_room",
+    "17967383555a7f362c",
     "approach",
     "stats",
     "calendar",
