@@ -31,6 +31,15 @@
     "memory_room": {
       "type": "tg-memory-room",
       "blocks": {
+        "slide_DAbg3W": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/b10c0a55-8cc3-42bd-b4df-904e0d26b32c.jpg",
+            "event": "togaether art with bashaques",
+            "city": "izmir",
+            "year": "2026"
+          }
+        },
         "slide_fM4TmX": {
           "type": "slide",
           "settings": {
@@ -151,6 +160,7 @@
         }
       },
       "block_order": [
+        "slide_DAbg3W",
         "slide_fM4TmX",
         "slide_qtjjAH",
         "slide_C9Kzwt",
