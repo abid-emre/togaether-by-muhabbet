@@ -392,7 +392,7 @@
         "anchor": "voices",
         "kicker": "voices of togaether",
         "heading": "in their own words.",
-        "max_items": 6,
+        "max_items": 9,
         "surface": false,
         "button_label": "share your experience",
         "form_intro": "<p>We'd love to hear how your circle felt. If you'd like a photo next to your words, reply to our email with it.</p>",
