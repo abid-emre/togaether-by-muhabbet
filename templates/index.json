@@ -402,6 +402,14 @@
     "partners": {
       "type": "tg-logo-wall",
       "blocks": {
+        "logo_HGiyNn": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/vw-arena-motto-logo-siyah.png",
+            "name": "partner",
+            "link": ""
+          }
+        },
         "logo_1": {
           "type": "logo",
           "settings": {
@@ -452,6 +460,7 @@
         }
       },
       "block_order": [
+        "logo_HGiyNn",
         "logo_1",
         "logo_2",
         "logo_3",
