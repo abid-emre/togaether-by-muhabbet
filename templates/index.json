@@ -31,6 +31,15 @@
     "memory_room": {
       "type": "tg-memory-room",
       "blocks": {
+        "slide_qtjjAH": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6532.jpg",
+            "event": "soho house member mixer",
+            "city": "istanbul",
+            "year": "2023"
+          }
+        },
         "slide_C9Kzwt": {
           "type": "slide",
           "settings": {
@@ -133,6 +142,7 @@
         }
       },
       "block_order": [
+        "slide_qtjjAH",
         "slide_C9Kzwt",
         "slide_ngmiUH",
         "slide_A8EeMn",
