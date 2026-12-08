@@ -31,6 +31,15 @@
     "memory_room": {
       "type": "tg-memory-room",
       "blocks": {
+        "slide_tV3Q8r": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/aed1b103-0ea7-4ae4-9c4e-38ff7e96148e.jpg",
+            "event": "pastavilla corporate event",
+            "city": "istanbul",
+            "year": "2025"
+          }
+        },
         "slide_RCydH3": {
           "type": "slide",
           "settings": {
@@ -169,6 +178,7 @@
         }
       },
       "block_order": [
+        "slide_tV3Q8r",
         "slide_RCydH3",
         "slide_DAbg3W",
         "slide_fM4TmX",
