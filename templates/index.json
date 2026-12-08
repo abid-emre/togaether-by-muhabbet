@@ -31,6 +31,15 @@
     "memory_room": {
       "type": "tg-memory-room",
       "blocks": {
+        "slide_ngmiUH": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/d19b419c-1c0f-48c8-81af-7579d24600a6.jpg",
+            "event": "togaether sound healing with merdol can",
+            "city": "istanbul",
+            "year": "2025"
+          }
+        },
         "slide_A8EeMn": {
           "type": "slide",
           "settings": {
@@ -115,6 +124,7 @@
         }
       },
       "block_order": [
+        "slide_ngmiUH",
         "slide_A8EeMn",
         "slide_qeMg6J",
         "slide_PHzVQn",
