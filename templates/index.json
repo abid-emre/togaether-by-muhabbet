@@ -31,6 +31,15 @@
     "memory_room": {
       "type": "tg-memory-room",
       "blocks": {
+        "slide_HQTD8g": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/IMG_9230.jpg",
+            "event": "community event",
+            "city": "barcelona",
+            "year": "2025"
+          }
+        },
         "slide_tV3Q8r": {
           "type": "slide",
           "settings": {
@@ -178,6 +187,7 @@
         }
       },
       "block_order": [
+        "slide_HQTD8g",
         "slide_tV3Q8r",
         "slide_RCydH3",
         "slide_DAbg3W",
