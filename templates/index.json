@@ -31,6 +31,15 @@
     "memory_room": {
       "type": "tg-memory-room",
       "blocks": {
+        "slide_A8EeMn": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/omnicom_6ba81755-c05d-4b69-bf74-c1ff8de5d1b2.png",
+            "event": "omnicom corporate event",
+            "city": "amsterdam",
+            "year": "2024"
+          }
+        },
         "slide_qeMg6J": {
           "type": "slide",
           "settings": {
@@ -106,6 +115,7 @@
         }
       },
       "block_order": [
+        "slide_A8EeMn",
         "slide_qeMg6J",
         "slide_PHzVQn",
         "slide_bbU3xq",
