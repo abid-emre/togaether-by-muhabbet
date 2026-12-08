@@ -31,6 +31,15 @@
     "memory_room": {
       "type": "tg-memory-room",
       "blocks": {
+        "slide_C9Kzwt": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6261.jpg",
+            "event": "assembly buildings corporate event",
+            "city": "istanbul",
+            "year": "2023"
+          }
+        },
         "slide_ngmiUH": {
           "type": "slide",
           "settings": {
@@ -124,6 +133,7 @@
         }
       },
       "block_order": [
+        "slide_C9Kzwt",
         "slide_ngmiUH",
         "slide_A8EeMn",
         "slide_qeMg6J",
