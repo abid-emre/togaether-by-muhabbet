@@ -401,6 +401,14 @@
     "partners": {
       "type": "tg-logo-wall",
       "blocks": {
+        "logo_Y4Xtc9": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/images_1_43d44673-f745-4089-a9b9-4125b1a73a60.png",
+            "name": "partner",
+            "link": ""
+          }
+        },
         "logo_NxJEG6": {
           "type": "logo",
           "settings": {
@@ -483,6 +491,7 @@
         }
       },
       "block_order": [
+        "logo_Y4Xtc9",
         "logo_NxJEG6",
         "logo_7Pc4Ph",
         "logo_W7Tkmy",
