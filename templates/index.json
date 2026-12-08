@@ -31,6 +31,15 @@
     "memory_room": {
       "type": "tg-memory-room",
       "blocks": {
+        "slide_fM4TmX": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/7aa93d20-b297-4986-a57f-c718ea7fbd06.jpg",
+            "event": "claude community house corporate event",
+            "city": "barcelona",
+            "year": "2026"
+          }
+        },
         "slide_qtjjAH": {
           "type": "slide",
           "settings": {
@@ -142,6 +151,7 @@
         }
       },
       "block_order": [
+        "slide_fM4TmX",
         "slide_qtjjAH",
         "slide_C9Kzwt",
         "slide_ngmiUH",
