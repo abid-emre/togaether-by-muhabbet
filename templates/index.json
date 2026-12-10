@@ -216,33 +216,6 @@
         "instagram_label": "follow @togaether_by_muhabbet"
       }
     },
-    "17967383555a7f362c": {
-      "type": "apps",
-      "blocks": {
-        "instafeed_app_block_dqe8qz": {
-          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
-          "settings": {
-            "title": "lately on instagram",
-            "title_color": "",
-            "title_size_v2": 0,
-            "alignment": "left",
-            "instafeed_margin_top": 0,
-            "instafeed_margin_bottom": 0,
-            "instafeed_margin_sides": 0,
-            "show_instagram_link": true,
-            "link_alignment": "left",
-            "link_color": "#000000",
-            "background_color": "",
-            "feed_id": "",
-            "html_area": ""
-          }
-        }
-      },
-      "block_order": [
-        "instafeed_app_block_dqe8qz"
-      ],
-      "settings": {}
-    },
     "approach": {
       "type": "tg-approach",
       "blocks": {
@@ -405,6 +378,33 @@
         "count_up": true,
         "surface": true
       }
+    },
+    "17967383555a7f362c": {
+      "type": "apps",
+      "blocks": {
+        "instafeed_app_block_dqe8qz": {
+          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
+          "settings": {
+            "title": "lately on instagram",
+            "title_color": "",
+            "title_size_v2": 0,
+            "alignment": "left",
+            "instafeed_margin_top": 0,
+            "instafeed_margin_bottom": 0,
+            "instafeed_margin_sides": 0,
+            "show_instagram_link": true,
+            "link_alignment": "left",
+            "link_color": "#000000",
+            "background_color": "",
+            "feed_id": "",
+            "html_area": ""
+          }
+        }
+      },
+      "block_order": [
+        "instafeed_app_block_dqe8qz"
+      ],
+      "settings": {}
     },
     "calendar": {
       "type": "tg-experience-calendar",
@@ -676,9 +676,9 @@
   "order": [
     "hero",
     "memory_room",
-    "17967383555a7f362c",
     "approach",
     "stats",
+    "17967383555a7f362c",
     "calendar",
     "faq",
     "host",
