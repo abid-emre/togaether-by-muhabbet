@@ -28,6 +28,100 @@
         "anchor": "hero"
       }
     },
+    "approach": {
+      "type": "tg-approach",
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "clock",
+            "title": "pause",
+            "text": "<p>We arrive, slow down and leave the day at the door.</p>"
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "sparkle",
+            "title": "play",
+            "text": "<p>Light, playful prompts help everyone loosen up and feel at ease.</p>"
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "icon": "quote",
+            "title": "share",
+            "text": "<p>Guided conversation where every voice has room, and listening matters as much as speaking.</p>"
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "icon": "heart",
+            "title": "gather",
+            "text": "<p>We close together, often over food, and leave a little more connected.</p>"
+          }
+        },
+        "principle_1": {
+          "type": "principle",
+          "settings": {
+            "icon": "grid",
+            "label": "intentional structure",
+            "text": "<p>A clear rhythm gives the evening shape, so nobody has to wonder what comes next.</p>"
+          }
+        },
+        "principle_2": {
+          "type": "principle",
+          "settings": {
+            "icon": "lines",
+            "label": "four steps in harmony",
+            "text": "<p>Pause, play, share and gather flow into each other.</p>"
+          }
+        },
+        "principle_3": {
+          "type": "principle",
+          "settings": {
+            "icon": "flower",
+            "label": "hosted & guided together",
+            "text": "<p>A host holds the space from the first hello to the last goodbye.</p>"
+          }
+        },
+        "principle_4": {
+          "type": "principle",
+          "settings": {
+            "icon": "waves",
+            "label": "fluid flow",
+            "text": "<p>The structure is there to support you, never to rush you.</p>"
+          }
+        },
+        "story": {
+          "type": "story",
+          "settings": {
+            "heading": "our story",
+            "text": "<p>Togaether began with muhabbet, the Turkish art of warm, unhurried conversation. We wanted to bring that feeling to people who had never met, in cities where it is easy to feel alone in a crowd.</p><p>Since then, thousands of strangers have sat down together in living rooms, gardens and studios across Türkiye and Spain. Some came back as friends. Some came back as hosts.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4",
+        "principle_1",
+        "principle_2",
+        "principle_3",
+        "principle_4",
+        "story"
+      ],
+      "settings": {
+        "anchor": "approach",
+        "kicker": "our approach",
+        "heading": "our approach and experience",
+        "intro": "<p>Every circle follows the same gentle rhythm, so strangers can settle in and meet each other for real.</p>",
+        "surface": false
+      }
+    },
     "memory_room": {
       "type": "tg-memory-room",
       "blocks": {
@@ -214,100 +308,6 @@
         "per_view": 3,
         "instagram_heading": "lately on instagram",
         "instagram_label": "follow @togaether_by_muhabbet"
-      }
-    },
-    "approach": {
-      "type": "tg-approach",
-      "blocks": {
-        "step_1": {
-          "type": "step",
-          "settings": {
-            "icon": "clock",
-            "title": "pause",
-            "text": "<p>We arrive, slow down and leave the day at the door.</p>"
-          }
-        },
-        "step_2": {
-          "type": "step",
-          "settings": {
-            "icon": "sparkle",
-            "title": "play",
-            "text": "<p>Light, playful prompts help everyone loosen up and feel at ease.</p>"
-          }
-        },
-        "step_3": {
-          "type": "step",
-          "settings": {
-            "icon": "quote",
-            "title": "share",
-            "text": "<p>Guided conversation where every voice has room, and listening matters as much as speaking.</p>"
-          }
-        },
-        "step_4": {
-          "type": "step",
-          "settings": {
-            "icon": "heart",
-            "title": "gather",
-            "text": "<p>We close together, often over food, and leave a little more connected.</p>"
-          }
-        },
-        "principle_1": {
-          "type": "principle",
-          "settings": {
-            "icon": "grid",
-            "label": "intentional structure",
-            "text": "<p>A clear rhythm gives the evening shape, so nobody has to wonder what comes next.</p>"
-          }
-        },
-        "principle_2": {
-          "type": "principle",
-          "settings": {
-            "icon": "lines",
-            "label": "four steps in harmony",
-            "text": "<p>Pause, play, share and gather flow into each other.</p>"
-          }
-        },
-        "principle_3": {
-          "type": "principle",
-          "settings": {
-            "icon": "flower",
-            "label": "hosted & guided together",
-            "text": "<p>A host holds the space from the first hello to the last goodbye.</p>"
-          }
-        },
-        "principle_4": {
-          "type": "principle",
-          "settings": {
-            "icon": "waves",
-            "label": "fluid flow",
-            "text": "<p>The structure is there to support you, never to rush you.</p>"
-          }
-        },
-        "story": {
-          "type": "story",
-          "settings": {
-            "heading": "our story",
-            "text": "<p>Togaether began with muhabbet, the Turkish art of warm, unhurried conversation. We wanted to bring that feeling to people who had never met, in cities where it is easy to feel alone in a crowd.</p><p>Since then, thousands of strangers have sat down together in living rooms, gardens and studios across Türkiye and Spain. Some came back as friends. Some came back as hosts.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "step_1",
-        "step_2",
-        "step_3",
-        "step_4",
-        "principle_1",
-        "principle_2",
-        "principle_3",
-        "principle_4",
-        "story"
-      ],
-      "settings": {
-        "anchor": "approach",
-        "kicker": "our approach",
-        "heading": "our approach and experience",
-        "intro": "<p>Every circle follows the same gentle rhythm, so strangers can settle in and meet each other for real.</p>",
-        "surface": false
       }
     },
     "stats": {
@@ -675,9 +675,9 @@
   },
   "order": [
     "hero",
-    "memory_room",
     "approach",
     "stats",
+    "memory_room",
     "17967383555a7f362c",
     "calendar",
     "faq",
