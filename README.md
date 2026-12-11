@@ -63,8 +63,9 @@ checks this again in the visitor's browser, because Shopify caches pages.
 
 **City** (`city`): `name`, `country`.
 
-**Testimonial** (`testimonial`): `name`, `quote`, `experience` (reference to
-Experience), `photo` (image), `consent` (true/false). Turn on the "Publishing"
+**Testimonial** (`testimonial`): `name`, `title` (single line text, optional:
+the person's job title or role, shown under their name), `quote`, `experience`
+(reference to Experience), `photo` (image), `consent` (true/false). Turn on the "Publishing"
 option so new entries stay as drafts until approved.
 
 **Host** (`host`): `name`, `role`, `one_line`, `portrait` (image).
