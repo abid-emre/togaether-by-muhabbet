@@ -1,5 +1,6 @@
 {%- comment -%}
-  Voices of togaether. Reads "testimonial" metaobject entries; only active
+  Voices of togaether. Reads "testimonial" metaobject entries (the optional
+  `title` field shows under the person's name); only active
   entries with consent show, so a new entry stays hidden until you approve it.
   "Share your experience" opens a contact form that arrives in the store inbox.
 {%- endcomment -%}
@@ -58,8 +59,13 @@
               </span>
             {%- endif -%}
             <span class="testimonial__meta">
-              {{- person | escape -}}
-              {%- if entry.experience.value != blank %} · {{ entry.experience.value.name.value | escape }}{% endif -%}
+              <span class="testimonial__name">
+                {{- person | escape -}}
+                {%- if entry.experience.value != blank %} · {{ entry.experience.value.name.value | escape }}{% endif -%}
+              </span>
+              {%- if entry.title.value != blank -%}
+                <span class="testimonial__title">{{ entry.title.value | escape }}</span>
+              {%- endif -%}
             </span>
           </div>
         </li>

@@ -287,7 +287,9 @@ a.past-card:hover .past-card__title { color: var(--color-accent-700); }
 .testimonial__person { display: flex; align-items: center; gap: var(--space-2); }
 .testimonial__avatar { width: 40px; height: 40px; flex: none; border-radius: 50%; object-fit: cover; filter: var(--photo-filter); }
 .testimonial__avatar--initials { display: grid; place-items: center; font-family: var(--font-heading); font-size: 15px; color: var(--color-accent-800); background: var(--color-accent-100); border: 1px solid var(--color-accent); }
-.testimonial__meta { font-size: 13px; color: var(--color-muted); }
+.testimonial__meta { display: flex; flex-direction: column; gap: 2px; min-width: 0; font-size: 13px; color: var(--color-muted); }
+.testimonial__name { color: var(--color-text); }
+.testimonial__title { font-size: 12px; }
 
 /* ── logo wall ────────────────────────────────────────────────────────── */
 
