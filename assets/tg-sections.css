@@ -226,6 +226,8 @@ svg.memory-room__placeholder, svg.hero__placeholder { filter: none; }
 
 .experience-card { height: 100%; gap: var(--space-3); padding: var(--space-4); background: var(--color-bg); }
 .experience-card--full { border-style: dashed; }
+.experience-card__image-link { display: block; }
+.experience-card__image { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 .experience-card__top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); }
 .experience-card__seats { font-size: 12px; color: var(--color-muted); }
 .experience-card__seats--open { color: var(--color-accent-700); }
