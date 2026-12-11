@@ -117,11 +117,37 @@
     });
   }
 
+  // Testimonials: quotes are clamped to three lines in CSS. Show "read more"
+  // only on quotes that are actually cut off, and toggle the full text.
+  function initReadMore() {
+    document.querySelectorAll('[data-read-more]:not([data-ready])').forEach(function (wrap) {
+      var text = wrap.querySelector('[data-read-more-text]');
+      var toggle = wrap.querySelector('[data-read-more-toggle]');
+      if (!text || !toggle) return;
+      wrap.dataset.ready = 'true';
+
+      var update = function () {
+        if (wrap.classList.contains('is-expanded')) return;
+        toggle.hidden = text.scrollHeight <= text.clientHeight + 1;
+      };
+      toggle.addEventListener('click', function () {
+        var expanded = wrap.classList.toggle('is-expanded');
+        toggle.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+        toggle.textContent = expanded ? toggle.dataset.labelLess : toggle.dataset.labelMore;
+      });
+      update();
+      if (window.ResizeObserver) new ResizeObserver(update).observe(text);
+      else window.addEventListener('resize', update);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(update);
+    });
+  }
+
   function init() {
     initHeader();
     initDrawer();
     initDialogs();
     initCopyLinks();
+    initReadMore();
   }
 
   document.addEventListener('DOMContentLoaded', initFormStatus);

@@ -45,7 +45,24 @@
           endfor
         -%}
         <li class="testimonial">
-          <blockquote class="testimonial__quote">{{ entry.quote.value | escape | newline_to_br }}</blockquote>
+          {%- assign quote_id = 'Quote-' | append: section.id | append: '-' | append: forloop.index -%}
+          <div class="testimonial__body" data-read-more>
+            <blockquote class="testimonial__quote" id="{{ quote_id }}" data-read-more-text>
+              {{- entry.quote.value | escape | newline_to_br -}}
+            </blockquote>
+            <button
+              type="button"
+              class="testimonial__toggle"
+              aria-controls="{{ quote_id }}"
+              aria-expanded="false"
+              data-read-more-toggle
+              data-label-more="{{ 'general.read_more' | t | escape }}"
+              data-label-less="{{ 'general.read_less' | t | escape }}"
+              hidden
+            >
+              {{- 'general.read_more' | t -}}
+            </button>
+          </div>
           <div class="testimonial__person">
             {%- if entry.photo.value != blank -%}
               {{

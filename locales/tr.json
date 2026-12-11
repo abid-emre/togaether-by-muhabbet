@@ -21,7 +21,9 @@
       "linkedin": "linkedin",
       "email": "e-posta"
     },
-    "close": "Kapat"
+    "close": "Kapat",
+    "read_more": "devamını oku",
+    "read_less": "daha az göster"
   },
   "accessibility": {
     "skip_to_content": "İçeriğe geç"

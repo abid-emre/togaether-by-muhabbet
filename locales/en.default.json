@@ -21,7 +21,9 @@
       "linkedin": "linkedin",
       "email": "email"
     },
-    "close": "Close"
+    "close": "Close",
+    "read_more": "read more",
+    "read_less": "read less"
   },
   "accessibility": {
     "skip_to_content": "Skip to content"
