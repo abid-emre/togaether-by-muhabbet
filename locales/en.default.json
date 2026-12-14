@@ -93,6 +93,10 @@
       "event_post_text": "poster, programme, announcement",
       "photos": "photos & film",
       "photos_text": "what the day looked like",
+      "photo_count": {
+        "one": "1 photo",
+        "other": "{{ count }} photos"
+      },
       "apply_title": "apply to join",
       "waitlist_text": "This circle is full. Leave your details and we'll write if a place opens or a new date is set.",
       "past_title": "this circle has gathered",

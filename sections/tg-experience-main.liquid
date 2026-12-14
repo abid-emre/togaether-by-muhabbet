@@ -133,9 +133,43 @@
           {%- endif -%}
         </dl>
 
-        {%- if entry.photo.value != blank -%}
+        {%- comment -%}
+          Photos: the main "photo" first, then every image in "photos"
+          (skipping the main one if it was added there too). One photo shows
+          as before; two or more become a carousel.
+        {%- endcomment -%}
+        {%- liquid
+          assign main_photo = entry.photo.value
+          assign gallery = entry.photos.value
+          assign photo_count = 0
+          if main_photo != blank
+            assign photo_count = 1
+          endif
+          for image in gallery
+            if image.media_type == 'video' or image.media_type == 'external_video'
+              continue
+            endif
+            if main_photo != blank and image.id == main_photo.id
+              continue
+            endif
+            assign photo_count = photo_count | plus: 1
+          endfor
+        -%}
+        {%- if photo_count == 1 -%}
+          {%- liquid
+            assign single_photo = main_photo
+            if single_photo == blank
+              for image in gallery
+                if image.media_type == 'video' or image.media_type == 'external_video'
+                  continue
+                endif
+                assign single_photo = image
+                break
+              endfor
+            endif
+          -%}
           {{
-            entry.photo.value
+            single_photo
             | image_url: width: 1600
             | image_tag:
               class: 'experience__photo plate',
@@ -144,6 +178,58 @@
               widths: '600, 900, 1200, 1600',
               sizes: '(min-width: 990px) 60vw, 100vw'
           }}
+        {%- elsif photo_count > 1 -%}
+          <tg-carousel class="carousel experience__gallery" style="--per-view: 1;">
+            <ul class="carousel__track experience__gallery-track plate" role="list" aria-label="{{ title | escape }}" data-track>
+              {%- if main_photo != blank -%}
+                <li class="carousel__slide" data-slide>
+                  {{
+                    main_photo
+                    | image_url: width: 1600
+                    | image_tag:
+                      class: 'experience__gallery-image',
+                      alt: main_photo.alt | default: title,
+                      loading: 'eager',
+                      widths: '600, 900, 1200, 1600',
+                      sizes: '(min-width: 990px) 60vw, 100vw'
+                  }}
+                </li>
+              {%- endif -%}
+              {%- for image in gallery -%}
+                {%- if image.media_type == 'video' or image.media_type == 'external_video' -%}{%- continue -%}{%- endif -%}
+                {%- if main_photo != blank and image.id == main_photo.id -%}{%- continue -%}{%- endif -%}
+                <li class="carousel__slide" data-slide>
+                  {{
+                    image
+                    | image_url: width: 1600
+                    | image_tag:
+                      class: 'experience__gallery-image',
+                      alt: image.alt | default: title,
+                      loading: 'lazy',
+                      widths: '600, 900, 1200, 1600',
+                      sizes: '(min-width: 990px) 60vw, 100vw'
+                  }}
+                </li>
+              {%- endfor -%}
+            </ul>
+            <div class="carousel__controls experience__gallery-controls">
+              <span class="experience__gallery-count text-muted">
+                {{- 'sections.experience.photo_count' | t: count: photo_count -}}
+              </span>
+              <div class="carousel__nav">
+                <div class="carousel__dots" data-dots></div>
+                <button type="button" class="btn btn-icon" data-prev>
+                  {% render 'tg-icon', icon: 'chevron-left' %}
+                  <span class="visually-hidden">{{ 'sections.memory_room.previous' | t }}</span>
+                </button>
+                <button type="button" class="btn btn-icon" data-next>
+                  {% render 'tg-icon', icon: 'chevron-right' %}
+                  <span class="visually-hidden">{{ 'sections.memory_room.next' | t }}</span>
+                </button>
+              </div>
+            </div>
+          </tg-carousel>
+          <script src="{{ 'tg-carousel.js' | asset_url }}" defer="defer"></script>
         {%- endif -%}
 
         {%- if entry.instagram_post.value != blank or entry.more_photos.value != blank -%}
@@ -298,8 +384,21 @@
     {%- if entry.introduction.value != blank %}
       "description": {{ entry.introduction.value | strip_html | truncate: 300 | json }},
     {%- endif %}
-    {%- if entry.photo.value != blank %}
-      "image": {{ entry.photo.value | image_url: width: 1200 | prepend: 'https:' | json }},
+    {%- if photo_count > 0 %}
+      "image": [
+        {%- assign ld_first = true -%}
+        {%- if main_photo != blank -%}
+          {{ main_photo | image_url: width: 1200 | prepend: 'https:' | json }}
+          {%- assign ld_first = false -%}
+        {%- endif -%}
+        {%- for image in gallery -%}
+          {%- if image.media_type == 'video' or image.media_type == 'external_video' -%}{%- continue -%}{%- endif -%}
+          {%- if main_photo != blank and image.id == main_photo.id -%}{%- continue -%}{%- endif -%}
+          {%- unless ld_first -%},{%- endunless -%}
+          {{ image | image_url: width: 1200 | prepend: 'https:' | json }}
+          {%- assign ld_first = false -%}
+        {%- endfor -%}
+      ],
     {%- endif %}
     "eventStatus": "https://schema.org/EventScheduled",
     {%- if city_name == 'online' %}

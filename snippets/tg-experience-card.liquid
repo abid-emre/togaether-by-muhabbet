@@ -14,6 +14,13 @@
     assign dates = entry.start_date.value | date: format: 'abbreviated_date'
   endif
   assign url = entry.system.url
+  comment
+    Cards show one photo: the main "photo", else the first of "photos".
+  endcomment
+  assign card_photo = card_photo
+  if card_photo == blank and entry.photos.value != blank
+    assign card_photo = entry.photos.value | first
+  endif
   assign intro = ''
   if entry.introduction.value != blank
     assign intro = entry.introduction | metafield_text | strip_newlines | truncatewords: 30
@@ -26,9 +33,9 @@
   {%- else -%}
     <div class="past-card">
   {%- endif -%}
-    {%- if entry.photo.value != blank -%}
+    {%- if card_photo != blank -%}
       {{
-        entry.photo.value
+        card_photo
         | image_url: width: 600
         | image_tag:
           class: 'past-card__image plate',
@@ -67,10 +74,10 @@
     endif
   -%}
   <article class="experience-card card{% if is_full %} experience-card--full{% endif %}">
-    {%- if entry.photo.value != blank -%}
+    {%- if card_photo != blank -%}
       {%- capture photo -%}
         {{
-          entry.photo.value
+          card_photo
           | image_url: width: 900
           | image_tag:
             class: 'experience-card__image plate',
