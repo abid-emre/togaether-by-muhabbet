@@ -78,6 +78,9 @@
           {%- endif -%}
         </span>
         <h1 class="experience__title">{{ title | escape }}</h1>
+        {%- if entry.introduction.value != blank -%}
+          <div class="experience__intro rte">{{ entry.introduction | metafield_tag }}</div>
+        {%- endif -%}
 
         <dl class="experience__meta">
           {%- if city_name != blank or location != blank -%}
@@ -141,10 +144,6 @@
               widths: '600, 900, 1200, 1600',
               sizes: '(min-width: 990px) 60vw, 100vw'
           }}
-        {%- endif -%}
-
-        {%- if entry.introduction.value != blank -%}
-          <div class="experience__intro rte">{{ entry.introduction | metafield_tag }}</div>
         {%- endif -%}
 
         {%- if entry.instagram_post.value != blank or entry.more_photos.value != blank -%}

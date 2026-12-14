@@ -14,6 +14,10 @@
     assign dates = entry.start_date.value | date: format: 'abbreviated_date'
   endif
   assign url = entry.system.url
+  assign intro = ''
+  if entry.introduction.value != blank
+    assign intro = entry.introduction | metafield_text | strip_newlines | truncatewords: 30
+  endif
 -%}
 
 {%- if past -%}
@@ -37,6 +41,9 @@
       <span class="past-card__image past-card__image--empty plate" aria-hidden="true"></span>
     {%- endif -%}
     <span class="past-card__title">{{ title | escape }}</span>
+    {%- if intro != blank -%}
+      <span class="past-card__intro">{{ intro | escape }}</span>
+    {%- endif -%}
     <span class="card-meta">
       {%- if city_name != blank -%}{{ city_name | escape }}{%- endif -%}
       {%- if city_name != blank and dates != blank %} · {% endif -%}
@@ -103,6 +110,9 @@
         {{ title | escape }}
       {%- endif -%}
     </h4>
+    {%- if intro != blank -%}
+      <p class="experience-card__intro">{{ intro | escape }}</p>
+    {%- endif -%}
 
     <dl class="experience-card__meta">
       {%- if city_name != blank -%}

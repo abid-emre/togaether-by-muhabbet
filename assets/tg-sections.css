@@ -232,6 +232,7 @@ svg.memory-room__placeholder, svg.hero__placeholder { filter: none; }
 .experience-card__seats { font-size: 12px; color: var(--color-muted); }
 .experience-card__seats--open { color: var(--color-accent-700); }
 .experience-card__title { font-size: 28px; font-weight: var(--font-display-weight); margin: 0; }
+.experience-card__intro { margin: 0; font-size: 14px; line-height: 1.5; color: var(--color-muted); display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .experience-card__title a { color: inherit; text-decoration: none; }
 .experience-card__title a:hover { color: var(--color-accent); }
 .experience-card__meta { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-2) var(--space-3); margin: 0; font-size: 13px; color: color-mix(in srgb, var(--color-text) 75%, transparent); }
@@ -245,6 +246,7 @@ svg.memory-room__placeholder, svg.hero__placeholder { filter: none; }
 .past-card__image { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; margin-bottom: var(--space-1); }
 .past-card__image--empty { display: block; background: var(--color-surface); filter: none; }
 .past-card__title { font-family: var(--font-heading); font-weight: var(--font-display-weight); font-size: 20px; line-height: 1.2; }
+.past-card__intro { font-size: 13px; line-height: 1.45; color: var(--color-muted); display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 a.past-card:hover .past-card__title { color: var(--color-accent-700); }
 
 /* ── faq ──────────────────────────────────────────────────────────────── */
@@ -350,7 +352,7 @@ a.past-card:hover .past-card__title { color: var(--color-accent-700); }
 .experience__meta dt .icon { width: 16px; height: 16px; color: var(--color-accent-700); }
 .experience__meta dd { margin: 2px 0 0; font-size: 15px; }
 .experience__photo { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; margin-bottom: var(--space-6); }
-.experience__intro { font-size: 16px; }
+.experience__intro { font-size: 17px; line-height: 1.6; margin-top: var(--space-3); color: var(--color-text); }
 .experience__links { display: grid; gap: var(--space-3); margin-top: var(--space-6); }
 @media (min-width: 750px) { .experience__links { grid-template-columns: 1fr 1fr; } }
 .experience__link { position: relative; height: 100%; color: inherit; text-decoration: none; padding-right: var(--space-8); }
