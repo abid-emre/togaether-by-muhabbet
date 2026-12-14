@@ -352,6 +352,11 @@ a.past-card:hover .past-card__title { color: var(--color-accent-700); }
 .experience__meta dt .icon { width: 16px; height: 16px; color: var(--color-accent-700); }
 .experience__meta dd { margin: 2px 0 0; font-size: 15px; }
 .experience__photo { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; margin-bottom: var(--space-6); }
+.experience__gallery { margin-bottom: var(--space-6); }
+.experience__gallery-track { box-sizing: border-box; }
+.experience__gallery .carousel__slide { flex-basis: 100%; }
+.experience__gallery-image { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.experience__gallery-count { font-size: 12px; }
 .experience__intro { font-size: 17px; line-height: 1.6; margin-top: var(--space-3); color: var(--color-text); }
 .experience__links { display: grid; gap: var(--space-3); margin-top: var(--space-6); }
 @media (min-width: 750px) { .experience__links { grid-template-columns: 1fr 1fr; } }

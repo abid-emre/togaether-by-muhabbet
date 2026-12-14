@@ -54,7 +54,9 @@ Create these in **Settings › Custom data › Metaobjects**. Field keys must ma
 `introduction`, `location`, `city` (reference to City), `start_date` (date),
 `dates_text`, `duration`, `event_type`, `language`, `price`, `quota` (integer),
 `seats_left` (integer), `host` (reference to Host), `photo` (image),
-`instagram_post` (URL), `more_photos` (URL), and optionally `end_date` (date)
+`photos` (optional, list of files, images only: extra photos; with two or more
+photos in total the experience page shows them as a carousel, the main `photo`
+first), `instagram_post` (URL), `more_photos` (URL), and optionally `end_date` (date)
 for events that run over several days. An entry moves to past on its own once
 its last day (`end_date`, else `start_date`) is before today; an "ongoing"
 entry without an end date stays ongoing until you set it to past. The theme

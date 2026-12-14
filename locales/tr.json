@@ -93,6 +93,10 @@
       "event_post_text": "afiş, program, duyuru",
       "photos": "fotoğraflar ve film",
       "photos_text": "o gün nasıl geçti",
+      "photo_count": {
+        "one": "1 fotoğraf",
+        "other": "{{ count }} fotoğraf"
+      },
       "apply_title": "katılmak için başvur",
       "waitlist_text": "Bu buluşma dolu. Bilgilerinizi bırakın; yer açılırsa ya da yeni tarih belirlenirse size yazalım.",
       "past_title": "bu buluşma gerçekleşti",

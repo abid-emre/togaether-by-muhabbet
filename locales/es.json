@@ -93,6 +93,10 @@
       "event_post_text": "cartel, programa, anuncio",
       "photos": "fotos y vídeo",
       "photos_text": "cómo fue el día",
+      "photo_count": {
+        "one": "1 foto",
+        "other": "{{ count }} fotos"
+      },
       "apply_title": "solicita tu plaza",
       "waitlist_text": "Este círculo está completo. Déjanos tus datos y te escribiremos si se libera una plaza o hay nueva fecha.",
       "past_title": "este círculo ya se reunió",
