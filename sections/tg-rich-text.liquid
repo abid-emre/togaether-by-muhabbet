@@ -4,7 +4,7 @@
 {%- endcomment -%}
 <section
   id="{{ section.settings.anchor | default: section.id | handle }}"
-  class="section{% if section.settings.surface %} section--surface{% endif %}"
+  class="section{% render 'tg-section-scheme', scheme: section.settings.color_scheme, surface: section.settings.surface %}"
 >
   <div class="page-width page-width--narrow text-{{ section.settings.alignment }}">
     {%- if section.settings.kicker != blank -%}
@@ -39,6 +39,7 @@
       "label": "Anchor id",
       "info": "Lets menu links jump here, e.g. \"approach\" for /#approach."
     },
+    { "type": "select", "id": "color_scheme", "label": "Background colour", "info": "Brand colours for this band. Theme default uses the surface checkbox.", "options": [ { "value": "default", "label": "Theme default" }, { "value": "cream", "label": "Cream" }, { "value": "sand", "label": "Sand" }, { "value": "blush", "label": "Soft terracotta" }, { "value": "terracotta", "label": "Terracotta (orange)" }, { "value": "burgundy", "label": "Burgundy" }, { "value": "olive", "label": "Soft olive" } ], "default": "default" },
     {
       "type": "text",
       "id": "kicker",

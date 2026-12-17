@@ -103,6 +103,11 @@
     --color-accent: {{ settings.color_accent }};
     --color-accent-2: {{ settings.color_accent_2 }};
     --color-brand: {{ settings.color_brand }};
+    --page-bg: {{ settings.color_background }};
+    --page-text: {{ settings.color_text }};
+    --page-surface: {{ settings.color_surface }};
+    --page-accent: {{ settings.color_accent }};
+    --page-brand: {{ settings.color_brand }};
     --color-divider: color-mix(in srgb, var(--color-text) 16%, transparent);
     --color-muted: color-mix(in srgb, var(--color-text) 55%, transparent);
 
@@ -122,6 +127,13 @@
     --font-body: 'DM Sans', system-ui, sans-serif;
     --font-script: 'Caveat', 'Segoe Script', cursive;
     --font-accent: 'Fraunces', Georgia, serif;
+    {%- if settings.section_heading_accent %}
+    --font-section-heading: var(--font-accent);
+    --font-section-heading-style: italic;
+    {%- else %}
+    --font-section-heading: var(--font-heading);
+    --font-section-heading-style: normal;
+    {%- endif %}
     --font-body-scale: {{ settings.body_scale | divided_by: 100.0 }};
     --font-heading-scale: {{ settings.heading_scale | divided_by: 100.0 }};
 

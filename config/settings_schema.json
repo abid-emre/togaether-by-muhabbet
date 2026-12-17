@@ -73,6 +73,13 @@
         "info": "e.g. https://cdn.shopify.com/s/files/…/Visore-Regular.woff2"
       },
       {
+        "type": "checkbox",
+        "id": "section_heading_accent",
+        "label": "Section headings in Fraunces italic",
+        "default": true,
+        "info": "The italic serif used for \"different spots, same heartbeat\". Turn off to use the regular heading font."
+      },
+      {
         "type": "range",
         "id": "heading_scale",
         "label": "Heading size",

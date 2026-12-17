@@ -1,0 +1,6 @@
+{%- comment -%}
+  Prints the background class for a homepage section.
+  Usage: class="section approach{% render 'tg-section-scheme', scheme: section.settings.color_scheme, surface: section.settings.surface %}"
+  A chosen colour wins; "Theme default" falls back to the older surface checkbox.
+{%- endcomment -%}
+{%- if scheme != blank and scheme != 'default' %} scheme scheme--{{ scheme }}{% elsif surface %} section--surface{% endif -%}

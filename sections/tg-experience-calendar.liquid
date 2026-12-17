@@ -55,7 +55,7 @@
 
 <section
   id="{{ section.settings.anchor | default: 'calendar' | handle }}"
-  class="section calendar{% if section.settings.surface %} section--surface{% endif %}"
+  class="section calendar{% render 'tg-section-scheme', scheme: section.settings.color_scheme, surface: section.settings.surface %}"
 >
   <div class="page-width">
     <tg-calendar data-default-tab="{{ section.settings.default_tab }}">
@@ -206,6 +206,7 @@
       "content": "Experiences come from Content › Metaobjects › Experience. Each entry's start date sorts it and moves it to past on its own."
     },
     { "type": "text", "id": "anchor", "label": "Anchor id", "default": "calendar" },
+    { "type": "select", "id": "color_scheme", "label": "Background colour", "info": "Brand colours for this band. Theme default uses the surface checkbox.", "options": [ { "value": "default", "label": "Theme default" }, { "value": "cream", "label": "Cream" }, { "value": "sand", "label": "Sand" }, { "value": "blush", "label": "Soft terracotta" }, { "value": "terracotta", "label": "Terracotta (orange)" }, { "value": "burgundy", "label": "Burgundy" }, { "value": "olive", "label": "Soft olive" } ], "default": "default" },
     { "type": "text", "id": "kicker", "label": "Kicker", "default": "experience calendar" },
     { "type": "text", "id": "heading", "label": "Heading", "default": "different spots, same heartbeat." },
     { "type": "richtext", "id": "note", "label": "Note" },

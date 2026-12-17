@@ -8,7 +8,7 @@
 
 <section
   id="{{ section.settings.anchor | default: 'contact' | handle }}"
-  class="section contact{% if section.settings.surface %} section--surface{% endif %}"
+  class="section contact{% render 'tg-section-scheme', scheme: section.settings.color_scheme, surface: section.settings.surface %}"
 >
   <div class="page-width contact__grid">
     <div class="contact__newsletter">
@@ -93,6 +93,7 @@
   "class": "section-contact",
   "settings": [
     { "type": "text", "id": "anchor", "label": "Anchor id", "default": "contact" },
+    { "type": "select", "id": "color_scheme", "label": "Background colour", "info": "Brand colours for this band. Theme default uses the surface checkbox.", "options": [ { "value": "default", "label": "Theme default" }, { "value": "cream", "label": "Cream" }, { "value": "sand", "label": "Sand" }, { "value": "blush", "label": "Soft terracotta" }, { "value": "terracotta", "label": "Terracotta (orange)" }, { "value": "burgundy", "label": "Burgundy" }, { "value": "olive", "label": "Soft olive" } ], "default": "default" },
     { "type": "checkbox", "id": "surface", "label": "Use surface background", "default": false },
     { "type": "header", "content": "Newsletter" },
     { "type": "text", "id": "newsletter_heading", "label": "Heading", "default": "letters to the circle" },

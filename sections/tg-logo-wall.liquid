@@ -1,12 +1,13 @@
 {%- comment -%}
-  Partners: a grid of logos, optionally muted until hover.
+  Partners: a grid of logos. "Uniform" turns every logo into the same dark
+  one-colour mark at the same size, and hides white backgrounds on JPGs.
 {%- endcomment -%}
 <section
   id="{{ section.settings.anchor | default: 'partners' | handle }}"
-  class="section logo-wall{% if section.settings.surface %} section--surface{% endif %}"
+  class="section logo-wall{% render 'tg-section-scheme', scheme: section.settings.color_scheme, surface: section.settings.surface %}"
 >
   <div class="page-width">
-    <div class="section-heading">
+    <div class="section-heading section-heading--wide">
       {%- if section.settings.kicker != blank -%}
         <span class="kicker">{%- render 'tg-icon', icon: 'building' -%}{{ section.settings.kicker | escape }}</span>
       {%- endif -%}
@@ -18,7 +19,8 @@
       {%- endif -%}
     </div>
 
-    <ul class="logo-wall__grid{% if section.settings.muted %} logo-wall__grid--muted{% endif %}" role="list">
+    {%- assign logo_style = section.settings.logo_style | default: 'uniform' -%}
+    <ul class="logo-wall__grid logo-wall__grid--{{ logo_style }}{% if logo_style == 'original' and section.settings.muted %} logo-wall__grid--muted{% endif %}" role="list">
       {%- for block in section.blocks -%}
         <li class="logo-wall__item" {{ block.shopify_attributes }}>
           {%- if block.settings.link != blank -%}
@@ -49,10 +51,20 @@
   "class": "section-logo-wall",
   "settings": [
     { "type": "text", "id": "anchor", "label": "Anchor id", "default": "partners" },
+    { "type": "select", "id": "color_scheme", "label": "Background colour", "info": "Brand colours for this band. Theme default uses the surface checkbox.", "options": [ { "value": "default", "label": "Theme default" }, { "value": "cream", "label": "Cream" }, { "value": "sand", "label": "Sand" }, { "value": "blush", "label": "Soft terracotta" }, { "value": "terracotta", "label": "Terracotta (orange)" }, { "value": "burgundy", "label": "Burgundy" }, { "value": "olive", "label": "Soft olive" } ], "default": "default" },
     { "type": "text", "id": "kicker", "label": "Kicker", "default": "partners" },
     { "type": "text", "id": "heading", "label": "Heading", "default": "the spaces and teams that trust us." },
     { "type": "richtext", "id": "text", "label": "Text" },
-    { "type": "checkbox", "id": "muted", "label": "Muted until hover", "default": true },
+    {
+      "type": "select", "id": "logo_style", "label": "Logo style",
+      "options": [
+        { "value": "uniform", "label": "Uniform: one colour, same size" },
+        { "value": "original", "label": "Original colours" }
+      ],
+      "default": "uniform",
+      "info": "Uniform works best with transparent PNG or SVG logos. White backgrounds on JPGs are hidden on the white tiles."
+    },
+    { "type": "checkbox", "id": "muted", "label": "Grey until hover (original colours only)", "default": true },
     { "type": "checkbox", "id": "surface", "label": "Use surface background", "default": false }
   ],
   "blocks": [
