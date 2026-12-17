@@ -18,7 +18,7 @@
         "height": "large",
         "heading_line_1": "come as you are.",
         "heading_line_2": "leave connected.",
-        "text": "<p>Small, hosted circles where strangers pause, play, share and gather.</p>",
+        "text": "<p>hosted circles where strangers pause, play, share and gather.</p>",
         "button_1_label": "apply to join",
         "button_1_link": "/#apply",
         "button_2_label": "see the calendar",
@@ -116,11 +116,81 @@
       ],
       "settings": {
         "anchor": "approach",
+        "color_scheme": "blush",
         "kicker": "about us",
         "heading": "our approach and experience",
         "intro": "<p>Every circle follows the same gentle rhythm, so strangers can settle in and meet each other for real.</p>",
-        "surface": false,
-        "color_scheme": "blush"
+        "surface": false
+      }
+    },
+    "stats": {
+      "type": "tg-stats",
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "prefix": "approx.",
+            "number": "5700",
+            "suffix": "",
+            "label": "participants",
+            "count_cities": false
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "prefix": "over",
+            "number": "1900",
+            "suffix": "",
+            "label": "hours of conversation",
+            "count_cities": false
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "prefix": "over",
+            "number": "450",
+            "suffix": "",
+            "label": "events",
+            "count_cities": false
+          }
+        },
+        "stat_4": {
+          "type": "stat",
+          "settings": {
+            "prefix": "about",
+            "number": "150",
+            "suffix": "",
+            "label": "venues",
+            "count_cities": false
+          }
+        },
+        "stat_5": {
+          "type": "stat",
+          "settings": {
+            "prefix": "",
+            "number": "16",
+            "suffix": "+",
+            "label": "countries & cities",
+            "count_cities": false
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3",
+        "stat_4",
+        "stat_5"
+      ],
+      "settings": {
+        "anchor": "stats",
+        "color_scheme": "burgundy",
+        "kicker": "until today",
+        "heading": "what we have gathered so far.",
+        "count_up": true,
+        "surface": true
       }
     },
     "memory_room": {
@@ -302,84 +372,14 @@
       ],
       "settings": {
         "anchor": "memory-room",
+        "color_scheme": "cream",
         "kicker": "our memory room",
         "heading": "memories that still breathe.",
         "intro": "<p>Moments from circles past, in Istanbul, Barcelona, Izmir and beyond.</p>",
         "autoplay_seconds": 4.5,
         "per_view": 3,
         "instagram_heading": "lately on instagram",
-        "instagram_label": "follow @togaether_by_muhabbet",
-        "color_scheme": "cream"
-      }
-    },
-    "stats": {
-      "type": "tg-stats",
-      "blocks": {
-        "stat_1": {
-          "type": "stat",
-          "settings": {
-            "prefix": "approx.",
-            "number": "5700",
-            "suffix": "",
-            "label": "participants",
-            "count_cities": false
-          }
-        },
-        "stat_2": {
-          "type": "stat",
-          "settings": {
-            "prefix": "over",
-            "number": "1900",
-            "suffix": "",
-            "label": "hours of conversation",
-            "count_cities": false
-          }
-        },
-        "stat_3": {
-          "type": "stat",
-          "settings": {
-            "prefix": "over",
-            "number": "450",
-            "suffix": "",
-            "label": "events",
-            "count_cities": false
-          }
-        },
-        "stat_4": {
-          "type": "stat",
-          "settings": {
-            "prefix": "about",
-            "number": "150",
-            "suffix": "",
-            "label": "venues",
-            "count_cities": false
-          }
-        },
-        "stat_5": {
-          "type": "stat",
-          "settings": {
-            "prefix": "",
-            "number": "16",
-            "suffix": "+",
-            "label": "countries & cities",
-            "count_cities": false
-          }
-        }
-      },
-      "block_order": [
-        "stat_1",
-        "stat_2",
-        "stat_3",
-        "stat_4",
-        "stat_5"
-      ],
-      "settings": {
-        "anchor": "stats",
-        "kicker": "until today",
-        "heading": "what we have gathered so far.",
-        "count_up": true,
-        "surface": true,
-        "color_scheme": "burgundy"
+        "instagram_label": "follow @togaether_by_muhabbet"
       }
     },
     "17967383555a7f362c": {
@@ -413,13 +413,27 @@
       "type": "tg-experience-calendar",
       "settings": {
         "anchor": "calendar",
+        "color_scheme": "sand",
         "kicker": "experience calendar",
         "heading": "different spots, same heartbeat.",
         "note": "",
         "default_tab": "all",
         "max_past": 8,
-        "surface": false,
-        "color_scheme": "sand"
+        "surface": false
+      }
+    },
+    "apply": {
+      "type": "tg-apply",
+      "settings": {
+        "anchor": "apply",
+        "color_scheme": "blush",
+        "kicker": "apply to join",
+        "heading": "save your seat in a circle.",
+        "intro": "<p>Pick the experience you'd like to join and tell us a little about yourself. We reply to every application by email.</p>",
+        "button_label": "send my application",
+        "default_phone_code": "+90",
+        "show_message": true,
+        "success_message": "Thank you for applying. We'll reply by email within a few days."
       }
     },
     "faq": {
@@ -478,18 +492,19 @@
       ],
       "settings": {
         "anchor": "first-time",
+        "color_scheme": "cream",
         "kicker": "first time here?",
         "heading": "what to expect at your first circle.",
         "box_title": "why we ask you to apply",
         "box_text": "<p>Each circle is small and carefully balanced. A short application helps us bring together people who will feel at home with each other.</p>",
-        "surface": false,
-        "color_scheme": "cream"
+        "surface": false
       }
     },
     "host": {
       "type": "tg-host",
       "settings": {
         "anchor": "host",
+        "color_scheme": "terracotta",
         "image": "shopify://shop_images/jamie.jpg",
         "kicker": "the host",
         "heading": "facilitating connection.",
@@ -498,23 +513,22 @@
         "surface": true,
         "button_label": "become a host",
         "form_intro": "<p>Tell us a little about yourself and why you'd like to host a circle.</p>",
-        "success_message": "Thank you. We'll be in touch soon.",
-        "color_scheme": "terracotta"
+        "success_message": "Thank you. We'll be in touch soon."
       }
     },
     "testimonials": {
       "type": "tg-testimonials",
       "settings": {
         "anchor": "voices",
+        "color_scheme": "blush",
         "kicker": "voices of togaether",
         "heading": "in their own words.",
+        "card_frame": "white",
         "max_items": 9,
         "surface": false,
         "button_label": "share your experience",
         "form_intro": "<p>We'd love to hear how your circle felt. If you'd like a photo next to your words, reply to our email with it.</p>",
-        "success_message": "Thank you for sharing. We'll read it with care.",
-        "color_scheme": "blush",
-        "card_frame": "white"
+        "success_message": "Thank you for sharing. We'll read it with care."
       }
     },
     "partners": {
@@ -642,13 +656,13 @@
       ],
       "settings": {
         "anchor": "partners",
+        "color_scheme": "sand",
         "kicker": "partners",
         "heading": "the spaces and teams that trust us.",
         "text": "",
+        "logo_style": "uniform",
         "muted": true,
-        "surface": true,
-        "color_scheme": "sand",
-        "logo_style": "uniform"
+        "surface": true
       }
     },
     "shop": {
@@ -663,14 +677,15 @@
         "link_label": "see all",
         "link": "",
         "anchor": "shop",
-        "surface": false,
-        "color_scheme": "cream"
+        "color_scheme": "cream",
+        "surface": false
       }
     },
     "contact": {
       "type": "tg-contact",
       "settings": {
         "anchor": "contact",
+        "color_scheme": "burgundy",
         "surface": false,
         "newsletter_heading": "letters to the circle",
         "newsletter_text": "<p>News of upcoming circles and a few words from our hosts.</p>",
@@ -680,22 +695,7 @@
         "corporate_heading": "where corporate culture meets genuine connection",
         "corporate_text": "<p>Bring a hosted circle to your team, offsite or event.</p>",
         "corporate_button": "start the conversation",
-        "corporate_success": "Thank you. We'll reply within a few days.",
-        "color_scheme": "burgundy"
-      }
-    },
-    "apply": {
-      "type": "tg-apply",
-      "settings": {
-        "anchor": "apply",
-        "color_scheme": "blush",
-        "kicker": "apply to join",
-        "heading": "save your seat in a circle.",
-        "intro": "<p>Pick the experience you'd like to join and tell us a little about yourself. We reply to every application by email.</p>",
-        "button_label": "send my application",
-        "default_phone_code": "+90",
-        "show_message": true,
-        "success_message": "Thank you for applying. We'll reply by email within a few days."
+        "corporate_success": "Thank you. We'll reply within a few days."
       }
     }
   },
