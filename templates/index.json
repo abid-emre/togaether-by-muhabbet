@@ -542,6 +542,70 @@
     "partners": {
       "type": "tg-logo-wall",
       "blocks": {
+        "logo_6jy8iV": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/05_soho-house-istanbul.png",
+            "name": "partner",
+            "link": ""
+          }
+        },
+        "logo_FMDb7B": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/the._tech_natiion.png",
+            "name": "partner",
+            "link": ""
+          }
+        },
+        "logo_P7agKw": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/codeway.png",
+            "name": "partner",
+            "link": ""
+          }
+        },
+        "logo_6dUENy": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/11_pastavilla.png",
+            "name": "partner",
+            "link": ""
+          }
+        },
+        "logo_Ji6eJc": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/10_nike.svg",
+            "name": "partner",
+            "link": ""
+          }
+        },
+        "logo_aXYnUT": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/08_omnicom-media-group.svg",
+            "name": "partner",
+            "link": ""
+          }
+        },
+        "logo_JTMeAM": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/03_justwork.png",
+            "name": "partner",
+            "link": ""
+          }
+        },
+        "logo_E3rNMg": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/13_masterpiece.png",
+            "name": "partner",
+            "link": ""
+          }
+        },
         "logo_a9UmGP": {
           "type": "logo",
           "settings": {
@@ -592,6 +656,14 @@
         }
       },
       "block_order": [
+        "logo_6jy8iV",
+        "logo_FMDb7B",
+        "logo_P7agKw",
+        "logo_6dUENy",
+        "logo_Ji6eJc",
+        "logo_aXYnUT",
+        "logo_JTMeAM",
+        "logo_E3rNMg",
         "logo_a9UmGP",
         "logo_wtjpy8",
         "logo_wzXFVy",
