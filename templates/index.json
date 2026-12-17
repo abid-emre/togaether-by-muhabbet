@@ -542,116 +542,44 @@
     "partners": {
       "type": "tg-logo-wall",
       "blocks": {
-        "logo_z4FX8k": {
+        "logo_wzXFVy": {
           "type": "logo",
           "settings": {
-            "image": "shopify://shop_images/logo.svg",
+            "image": "shopify://shop_images/04_assembly_6c4ee544-6185-4231-82d5-7698985cae50.png",
             "name": "partner",
             "link": ""
           }
         },
-        "logo_Y4Xtc9": {
+        "logo_PFNkfp": {
           "type": "logo",
           "settings": {
-            "image": "shopify://shop_images/images_1_43d44673-f745-4089-a9b9-4125b1a73a60.png",
+            "image": "shopify://shop_images/02_the-cover.svg",
             "name": "partner",
             "link": ""
           }
         },
-        "logo_NxJEG6": {
+        "logo_ghz3wx": {
           "type": "logo",
           "settings": {
-            "image": "shopify://shop_images/images_4.png",
+            "image": "shopify://shop_images/06_kolektif-house.svg",
             "name": "partner",
             "link": ""
           }
         },
-        "logo_7Pc4Ph": {
+        "logo_FiwMcr": {
           "type": "logo",
           "settings": {
-            "image": "shopify://shop_images/images_388d4e30-63a5-49d6-9c85-33c9cc52e452.png",
-            "name": "partner",
-            "link": ""
-          }
-        },
-        "logo_W7Tkmy": {
-          "type": "logo",
-          "settings": {
-            "image": "shopify://shop_images/ID-01449-Kolektif-House.png",
-            "name": "partner",
-            "link": ""
-          }
-        },
-        "logo_HGiyNn": {
-          "type": "logo",
-          "settings": {
-            "image": "shopify://shop_images/vw-arena-motto-logo-siyah.png",
-            "name": "partner",
-            "link": ""
-          }
-        },
-        "logo_1": {
-          "type": "logo",
-          "settings": {
-            "image": "shopify://shop_images/images.png",
-            "name": "omnicom",
-            "link": ""
-          }
-        },
-        "logo_2": {
-          "type": "logo",
-          "settings": {
-            "image": "shopify://shop_images/001-nike-logos-swoosh-black.jpg",
-            "name": "partner",
-            "link": ""
-          }
-        },
-        "logo_3": {
-          "type": "logo",
-          "settings": {
-            "image": "shopify://shop_images/Adsiz_tasarim-2.jpg",
-            "name": "partner",
-            "link": ""
-          }
-        },
-        "logo_4": {
-          "type": "logo",
-          "settings": {
-            "image": "shopify://shop_images/images_1.png",
-            "name": "partner",
-            "link": ""
-          }
-        },
-        "logo_5": {
-          "type": "logo",
-          "settings": {
-            "image": "shopify://shop_images/images_2.png",
-            "name": "partner",
-            "link": ""
-          }
-        },
-        "logo_6": {
-          "type": "logo",
-          "settings": {
-            "image": "shopify://shop_images/Claude-Logo.png",
+            "image": "shopify://shop_images/12_4c1h-employee-experience.png",
             "name": "partner",
             "link": ""
           }
         }
       },
       "block_order": [
-        "logo_z4FX8k",
-        "logo_Y4Xtc9",
-        "logo_NxJEG6",
-        "logo_7Pc4Ph",
-        "logo_W7Tkmy",
-        "logo_HGiyNn",
-        "logo_1",
-        "logo_2",
-        "logo_3",
-        "logo_4",
-        "logo_5",
-        "logo_6"
+        "logo_wzXFVy",
+        "logo_PFNkfp",
+        "logo_ghz3wx",
+        "logo_FiwMcr"
       ],
       "settings": {
         "anchor": "partners",
