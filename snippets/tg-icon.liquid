@@ -2,7 +2,7 @@
   Renders an inline SVG icon.
 
   Accepts:
-  - icon {String}: menu, close, instagram, whatsapp, linkedin, email, arrow-right,
+  - icon {String}: menu, close, instagram, whatsapp, linkedin, youtube, email, arrow-right,
     arrow-up-right, chevron-left, chevron-right, plus, info, clock, sparkle, quote,
     heart, grid, lines, flower, waves, pin, calendar, home, language, tag, users,
     building, link, people, minus, bag, camera, compass, chart, help, message,
@@ -34,6 +34,9 @@
     {%- when 'linkedin' -%}
       <rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/>
       <path d="M8 10.5V16M8 7.8v.1M11.5 16v-5.5M11.5 13c0-1.5 1-2.6 2.4-2.6s2.1 1 2.1 2.6V16"/>
+    {%- when 'youtube' -%}
+      <rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/>
+      <path d="M10.2 9.4v5.2l4.5-2.6z" fill="currentColor" stroke="none"/>
     {%- when 'email' -%}
       <rect x="3.5" y="5.5" width="17" height="13" rx="1.5"/>
       <path d="M4 7l8 6 8-6"/>
