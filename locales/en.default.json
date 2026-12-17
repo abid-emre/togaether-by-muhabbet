@@ -182,6 +182,8 @@
     "optional": "(optional)",
     "motivation": "why would you like to host?",
     "experience": "which experience?",
+    "choose_experience": "pick an experience",
+    "any_experience": "not sure yet, any upcoming circle",
     "your_words": "your words",
     "testimonial_consent": "I'm happy for Togaether to share my words on the website.",
     "team_message": "tell us about your team…",

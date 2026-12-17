@@ -18,7 +18,7 @@
           "type": "apply_button",
           "settings": {
             "label": "apply to join",
-            "link": "/#contact"
+            "link": "/#apply"
           }
         }
       },

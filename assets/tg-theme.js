@@ -142,12 +142,62 @@
     });
   }
 
+  // Apply form: pick an experience in the list. Calendar cards carry
+  // data-apply-experience; links can also pass ?experience=<handle>. Entries
+  // whose last day has passed are removed, since the page may be cached.
+  function selectExperience(handle) {
+    var picked = false;
+    document.querySelectorAll('select[data-experience-select]').forEach(function (select) {
+      Array.prototype.forEach.call(select.options, function (option) {
+        if (option.dataset.handle === handle) {
+          select.value = option.value;
+          picked = true;
+        }
+      });
+    });
+    return picked;
+  }
+
+  function initApplyForm() {
+    var selects = document.querySelectorAll('select[data-experience-select]');
+    if (!selects.length) return;
+    var now = new Date();
+    var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+    var today = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate());
+    selects.forEach(function (select) {
+      select.querySelectorAll('option[data-ends]').forEach(function (option) {
+        if (option.dataset.ends < today) option.remove();
+      });
+    });
+
+    var fromUrl = new URLSearchParams(window.location.search).get('experience');
+    if (fromUrl) selectExperience(fromUrl);
+
+    if (document.documentElement.dataset.applyReady) return;
+    document.documentElement.dataset.applyReady = 'true';
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest('[data-apply-experience]');
+      if (!link) return;
+      var form = document.querySelector('select[data-experience-select]');
+      if (!form) return; // no form on this page: follow the link to the homepage
+      var section = form.closest('section');
+      if (!selectExperience(link.dataset.applyExperience)) return;
+      event.preventDefault();
+      if (section) {
+        section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (section.id && history.replaceState) history.replaceState(null, '', '#' + section.id);
+      }
+      setTimeout(function () { form.focus({ preventScroll: true }); }, 400);
+    });
+  }
+
   function init() {
     initHeader();
     initDrawer();
     initDialogs();
     initCopyLinks();
     initReadMore();
+    initApplyForm();
   }
 
   document.addEventListener('DOMContentLoaded', initFormStatus);

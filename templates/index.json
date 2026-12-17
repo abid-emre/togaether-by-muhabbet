@@ -20,7 +20,7 @@
         "heading_line_2": "leave connected.",
         "text": "<p>Small, hosted circles where strangers pause, play, share and gather.</p>",
         "button_1_label": "apply to join",
-        "button_1_link": "/#calendar",
+        "button_1_link": "/#apply",
         "button_2_label": "see the calendar",
         "button_2_link": "/#calendar",
         "button_3_label": "our approach",
@@ -683,6 +683,20 @@
         "corporate_success": "Thank you. We'll reply within a few days.",
         "color_scheme": "burgundy"
       }
+    },
+    "apply": {
+      "type": "tg-apply",
+      "settings": {
+        "anchor": "apply",
+        "color_scheme": "blush",
+        "kicker": "apply to join",
+        "heading": "save your seat in a circle.",
+        "intro": "<p>Pick the experience you'd like to join and tell us a little about yourself. We reply to every application by email.</p>",
+        "button_label": "send my application",
+        "default_phone_code": "+90",
+        "show_message": true,
+        "success_message": "Thank you for applying. We'll reply by email within a few days."
+      }
     }
   },
   "order": [
@@ -692,6 +706,7 @@
     "memory_room",
     "17967383555a7f362c",
     "calendar",
+    "apply",
     "faq",
     "host",
     "testimonials",

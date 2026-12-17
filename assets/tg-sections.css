@@ -362,6 +362,13 @@ a.past-card:hover .past-card__title { color: var(--color-accent-700); }
 }
 .logo-wall__grid--uniform .logo-wall__name { color: var(--page-text); }
 
+/* ── apply ──────────────────────────────────────────────────────────── */
+
+.apply__grid { display: grid; gap: var(--space-8); }
+@media (min-width: 990px) { .apply__grid { grid-template-columns: 1fr 1.1fr; gap: var(--space-12); align-items: start; } }
+.apply__form { max-width: 620px; }
+.apply__form select[data-experience-select] { font-size: 16px; }
+
 /* ── contact ──────────────────────────────────────────────────────────── */
 
 .contact__grid { display: grid; gap: var(--space-12); }

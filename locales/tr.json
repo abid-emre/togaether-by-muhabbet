@@ -182,6 +182,8 @@
     "optional": "(isteğe bağlı)",
     "motivation": "neden ev sahibi olmak istiyorsunuz?",
     "experience": "hangi deneyim?",
+    "choose_experience": "bir deneyim seçin",
+    "any_experience": "henüz emin değilim, yaklaşan herhangi bir buluşma",
     "your_words": "sizin sözleriniz",
     "testimonial_consent": "Sözlerimin Togaether web sitesinde paylaşılmasını kabul ediyorum.",
     "team_message": "bize ekibinizden bahsedin…",

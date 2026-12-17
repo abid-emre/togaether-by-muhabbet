@@ -182,6 +182,8 @@
     "optional": "(opcional)",
     "motivation": "¿por qué te gustaría ser anfitrión?",
     "experience": "¿qué experiencia?",
+    "choose_experience": "elige una experiencia",
+    "any_experience": "aún no lo sé, cualquier próximo círculo",
     "your_words": "tus palabras",
     "testimonial_consent": "Acepto que Togaether comparta mis palabras en su web.",
     "team_message": "cuéntanos sobre tu equipo…",

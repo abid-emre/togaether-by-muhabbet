@@ -1,0 +1,165 @@
+{%- comment -%}
+  Apply to join: one application form for every open experience. The
+  "which experience?" list holds the upcoming and ongoing entries from Content ›
+  Metaobjects › Experience, soonest first; full ones are marked as waitlist.
+
+  Calendar cards without their own experience page, the header "apply"
+  button and the hero button point here (#apply). A card also picks its
+  experience in the list (tg-theme.js), and so does ?experience=<handle> in
+  the link. Entries whose last day has passed are dropped in the browser too,
+  because Shopify caches the page.
+{%- endcomment -%}
+{%- assign form_id = 'ApplyForm-' | append: section.id -%}
+{%- assign open_list = '' -%}
+
+{%- paginate shop.metaobjects.experience.values by 250 -%}
+  {%- for entry in shop.metaobjects.experience.values -%}
+    {%- capture status -%}{%- render 'tg-experience-status', entry: entry -%}{%- endcapture -%}
+    {%- liquid
+      assign status = status | strip
+      if status != 'past'
+        assign start = entry.start_date.value | date: '%Y-%m-%d'
+        if start == blank
+          assign start = '9999-12-31'
+        endif
+        assign open_list = open_list | append: start | append: '|' | append: entry.system.handle | append: '##'
+      endif
+    -%}
+  {%- endfor -%}
+{%- endpaginate -%}
+{%- assign open_keys = open_list | split: '##' | sort -%}
+
+<section
+  id="{{ section.settings.anchor | default: 'apply' | handle }}"
+  class="section apply{% render 'tg-section-scheme', scheme: section.settings.color_scheme %}"
+>
+  <div class="page-width">
+    <div class="apply__grid">
+      <div class="section-heading">
+        {%- if section.settings.kicker != blank -%}
+          <span class="kicker">{%- render 'tg-icon', icon: 'heart' -%}{{ section.settings.kicker | escape }}</span>
+        {%- endif -%}
+        {%- if section.settings.heading != blank -%}
+          <h2 class="h1">{{ section.settings.heading | escape }}</h2>
+        {%- endif -%}
+        {%- if section.settings.intro != blank -%}
+          <div class="section-heading__intro rte">{{ section.settings.intro }}</div>
+        {%- endif -%}
+      </div>
+
+      {%- form 'contact', id: form_id, class: 'apply__form' -%}
+        {% render 'tg-form-status', form: form, success: section.settings.success_message %}
+        <input type="hidden" name="contact[form]" value="application">
+        <div class="field">
+          <label for="{{ form_id }}-experience">{{ 'forms.experience' | t }}</label>
+          <select class="input" id="{{ form_id }}-experience" name="contact[experience]" required data-experience-select>
+            <option value="" disabled selected>{{ 'forms.choose_experience' | t }}</option>
+            {%- for key in open_keys -%}
+              {%- liquid
+                assign handle = key | split: '|' | last
+                assign entry = shop.metaobjects.experience[handle]
+                if entry == blank
+                  continue
+                endif
+                assign label = entry.name.value | default: handle
+                assign city_name = entry.city.value.name.value
+                if city_name != blank
+                  assign label = label | append: ' · ' | append: city_name
+                endif
+                assign dates = entry.dates_text.value
+                if dates == blank and entry.start_date.value != blank
+                  assign dates = entry.start_date.value | date: format: 'abbreviated_date'
+                endif
+                if dates != blank
+                  assign label = label | append: ' · ' | append: dates
+                endif
+                assign seats = entry.seats_left.value
+                assign is_full = false
+                if seats != blank and seats <= 0
+                  assign is_full = true
+                endif
+              -%}
+              {%- capture ends -%}{%- render 'tg-experience-ends', entry: entry -%}{%- endcapture -%}
+              {%- assign ends = ends | strip -%}
+              <option
+                value="{{ label | escape }}{% if is_full %} ({{ 'sections.calendar.join_waitlist' | t | escape }}){% endif %}"
+                data-handle="{{ handle | escape }}"
+                {% if ends != blank %}data-ends="{{ ends }}"{% endif %}
+              >
+                {{- label | escape -}}
+                {%- if is_full %} ({{ 'sections.calendar.join_waitlist' | t | escape }}){% endif -%}
+              </option>
+            {%- endfor -%}
+            <option value="{{ 'forms.any_experience' | t | escape }}" data-handle="any">{{ 'forms.any_experience' | t }}</option>
+          </select>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="{{ form_id }}-first">{{ 'forms.first_name' | t }}</label>
+            <input class="input" id="{{ form_id }}-first" type="text" name="contact[first_name]" autocomplete="given-name" required>
+          </div>
+          <div class="field">
+            <label for="{{ form_id }}-last">{{ 'forms.last_name' | t }}</label>
+            <input class="input" id="{{ form_id }}-last" type="text" name="contact[last_name]" autocomplete="family-name" required>
+          </div>
+        </div>
+        {% render 'tg-phone-field', id: form_id, default_code: section.settings.default_phone_code, required: true %}
+        <div class="field">
+          <label for="{{ form_id }}-email">{{ 'forms.email' | t }}</label>
+          <input class="input" id="{{ form_id }}-email" type="email" name="contact[email]" autocomplete="email" required>
+        </div>
+        {%- if section.settings.show_message -%}
+          <div class="field">
+            <label for="{{ form_id }}-message">
+              {{- 'forms.message' | t }} {{ 'forms.optional' | t -}}
+            </label>
+            <textarea class="input" id="{{ form_id }}-message" name="contact[body]"></textarea>
+          </div>
+        {%- endif -%}
+        <button type="submit" class="btn btn-solid">{{ section.settings.button_label | default: 'apply' | escape }}</button>
+      {%- endform -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Apply to join",
+  "tag": "div",
+  "class": "section-apply",
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "The experience list shows upcoming and ongoing entries from Content › Metaobjects › Experience. Applications arrive in the store inbox like other contact forms."
+    },
+    { "type": "text", "id": "anchor", "label": "Anchor id", "default": "apply", "info": "Link buttons to /#apply to open this form." },
+    { "type": "select", "id": "color_scheme", "label": "Background colour", "options": [ { "value": "default", "label": "Theme default" }, { "value": "cream", "label": "Cream" }, { "value": "sand", "label": "Sand" }, { "value": "blush", "label": "Soft terracotta" }, { "value": "terracotta", "label": "Terracotta (orange)" }, { "value": "burgundy", "label": "Burgundy" }, { "value": "olive", "label": "Soft olive" } ], "default": "blush" },
+    { "type": "text", "id": "kicker", "label": "Kicker", "default": "apply to join" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "save your seat in a circle." },
+    {
+      "type": "richtext",
+      "id": "intro",
+      "label": "Text",
+      "default": "<p>Pick the experience you'd like to join and tell us a little about yourself. We reply to every application by email.</p>"
+    },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "send my application" },
+    {
+      "type": "select",
+      "id": "default_phone_code",
+      "label": "Default country code",
+      "options": [
+        { "value": "+90", "label": "+90 Türkiye" },
+        { "value": "+34", "label": "+34 España" }
+      ],
+      "default": "+90"
+    },
+    { "type": "checkbox", "id": "show_message", "label": "Show \"anything we should know?\" field", "default": true },
+    { "type": "text", "id": "success_message", "label": "Thank-you message", "default": "Thank you for applying. We'll reply by email within a few days." }
+  ],
+  "presets": [
+    {
+      "name": "Apply to join"
+    }
+  ]
+}
+{% endschema %}
