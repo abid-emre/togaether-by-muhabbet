@@ -83,7 +83,7 @@
           "type": "principle",
           "settings": {
             "icon": "flower",
-            "label": "facilitated and hosted  together",
+            "label": "facilitated and hosted",
             "text": "<p>it starts with a warm welcome to help everyone feel at home; from there, everyone's presence and essence help shape together.</p>"
           }
         },
@@ -91,8 +91,8 @@
           "type": "principle",
           "settings": {
             "icon": "waves",
-            "label": "fluid flow",
-            "text": "<p>The structure is there to support you, never to rush you.</p>"
+            "label": "natural pace",
+            "text": "<p>the rhythm keeps us gently moving so we speak from the heart and our unfiltered essence, not overthinking.</p>"
           }
         },
         "story": {
