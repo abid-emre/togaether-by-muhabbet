@@ -542,6 +542,22 @@
     "partners": {
       "type": "tg-logo-wall",
       "blocks": {
+        "logo_AmVULy": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/The_Tech_Nation_logo_in_burgundy.png",
+            "name": "partner",
+            "link": ""
+          }
+        },
+        "logo_DBMrJF": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Solid_brown_Codeway_fox_logo.png",
+            "name": "partner",
+            "link": ""
+          }
+        },
         "logo_6jy8iV": {
           "type": "logo",
           "settings": {
@@ -656,6 +672,8 @@
         }
       },
       "block_order": [
+        "logo_AmVULy",
+        "logo_DBMrJF",
         "logo_6jy8iV",
         "logo_FMDb7B",
         "logo_P7agKw",
