@@ -11,6 +11,7 @@
 <section
   id="{{ section.settings.anchor | default: 'approach' | handle }}"
   class="section approach{% render 'tg-section-scheme', scheme: section.settings.color_scheme, surface: section.settings.surface %}"
+  {%- if section.settings.custom_bg != blank %} style="--color-bg: {{ section.settings.custom_bg }}; --color-surface: color-mix(in srgb, {{ section.settings.custom_bg }} 85%, black);"{% endif %}
 >
   <div class="page-width">
     <div class="section-heading">
@@ -90,6 +91,7 @@
   "settings": [
     { "type": "text", "id": "anchor", "label": "Anchor id", "default": "approach" },
     { "type": "select", "id": "color_scheme", "label": "Background colour", "info": "Brand colours for this band. Theme default uses the surface checkbox.", "options": [ { "value": "default", "label": "Theme default" }, { "value": "cream", "label": "Cream" }, { "value": "sand", "label": "Sand" }, { "value": "blush", "label": "Soft terracotta" }, { "value": "terracotta", "label": "Terracotta (orange)" }, { "value": "burgundy", "label": "Burgundy" }, { "value": "olive", "label": "Soft olive" } ], "default": "default" },
+    { "type": "color", "id": "custom_bg", "label": "Custom background colour", "info": "Optional. Replaces the background colour above but keeps its text colours, so pair a dark colour with Terracotta or Burgundy (light text) and a light one with the others." },
     { "type": "text", "id": "kicker", "label": "Kicker", "default": "our approach" },
     { "type": "text", "id": "heading", "label": "Heading", "default": "our approach and experience" },
     { "type": "richtext", "id": "intro", "label": "Intro", "default": "<p>Every circle follows the same gentle rhythm, so strangers can settle in and meet each other for real.</p>" },

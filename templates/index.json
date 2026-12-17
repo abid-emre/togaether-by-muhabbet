@@ -120,7 +120,8 @@
         "kicker": "about us",
         "heading": "our approach and experience",
         "intro": "<p>Every circle follows the same gentle rhythm, so strangers can settle in and meet each other for real.</p>",
-        "surface": false
+        "surface": false,
+        "custom_bg": "#925b4a"
       }
     },
     "stats": {
