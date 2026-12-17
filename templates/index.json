@@ -75,16 +75,16 @@
           "type": "principle",
           "settings": {
             "icon": "lines",
-            "label": "four steps in harmony",
-            "text": "<p>Pause, play, share and gather flow into each other.</p>"
+            "label": "a connected arc",
+            "text": "<p><em>&nbsp;pause, play, share and gather flow in harmony, each setting the stage for the next.</em></p><h3></h3>"
           }
         },
         "principle_3": {
           "type": "principle",
           "settings": {
             "icon": "flower",
-            "label": "hosted & guided together",
-            "text": "<p>A host holds the space from the first hello to the last goodbye.</p>"
+            "label": "facilitated and hosted  together",
+            "text": "<p>it starts with a warm welcome to help everyone feel at home; from there, everyone's presence and essence help shape together.</p>"
           }
         },
         "principle_4": {
