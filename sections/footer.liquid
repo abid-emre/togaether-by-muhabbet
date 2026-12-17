@@ -72,6 +72,14 @@
                     </a>
                   </li>
                 {%- endif -%}
+                {%- if settings.social_youtube_link != blank -%}
+                  <li>
+                    <a href="{{ settings.social_youtube_link }}" target="_blank" rel="noopener">
+                      {% render 'tg-icon', icon: 'youtube' %}
+                      {{- 'general.social.youtube' | t -}}
+                    </a>
+                  </li>
+                {%- endif -%}
                 {%- if settings.contact_email != blank -%}
                   <li>
                     <a href="mailto:{{ settings.contact_email }}">

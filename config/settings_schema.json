@@ -145,6 +145,12 @@
       },
       {
         "type": "text",
+        "id": "social_youtube_link",
+        "label": "YouTube",
+        "info": "Leave empty to hide the YouTube link."
+      },
+      {
+        "type": "text",
         "id": "contact_email",
         "label": "Contact email"
       }
