@@ -98,6 +98,7 @@ figcaption { font-size: 11px; margin-top: var(--space-1); color: var(--color-mut
 
 .section { padding-block: var(--section-padding, var(--space-16)); }
 .section--surface { background: var(--color-surface); }
+.section[style*='--color-bg'] { background: var(--color-bg); } /* custom background colour */
 
 /* ── section colour schemes ───────────────────────────────────────────────
    Picked per section ("Background colour"). Each scheme sets the base
