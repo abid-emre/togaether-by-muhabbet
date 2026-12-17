@@ -362,6 +362,16 @@ a.past-card:hover .past-card__title { color: var(--color-accent-700); }
 }
 .logo-wall__grid--uniform .logo-wall__name { color: var(--page-text); }
 
+/* ── apps (Instafeed and other app blocks) ────────────────────────────── */
+
+.apps--tight { padding-top: var(--space-6); }
+.apps__header {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+.apps__title { margin-bottom: 0; }
+.apps__blocks > * { margin-inline: 0 !important; }
+
 /* ── apply ──────────────────────────────────────────────────────────── */
 
 .apply__grid { display: grid; gap: var(--space-8); }

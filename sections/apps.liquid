@@ -1,0 +1,56 @@
+{%- comment -%}
+  Apps: holds app blocks (such as Instafeed) inside the page width, so they
+  line up with the other sections. An optional heading with an icon and a
+  follow link sits above them, styled like the other section headings; clear
+  the app's own title so it isn't shown twice.
+{%- endcomment -%}
+<section
+  class="section apps{% if section.settings.tight_top %} apps--tight{% endif %}{% render 'tg-section-scheme', scheme: section.settings.color_scheme %}"
+>
+  <div class="page-width">
+    {%- if section.settings.heading != blank -%}
+      <div class="apps__header">
+        <span class="kicker apps__title">
+          {%- if section.settings.icon != 'none' -%}{%- render 'tg-icon', icon: section.settings.icon -%}{%- endif -%}
+          {{- section.settings.heading | escape -}}
+        </span>
+        {%- if section.settings.link_label != blank and settings.social_instagram_link != blank -%}
+          <a class="btn btn-ghost" href="{{ settings.social_instagram_link }}" target="_blank" rel="noopener">
+            {{- section.settings.link_label | escape -}}
+            {% render 'tg-icon', icon: 'arrow-up-right' %}
+          </a>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+    <div class="apps__blocks">
+      {%- for block in section.blocks -%}
+        {% render block %}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Apps",
+  "tag": "div",
+  "class": "section-apps",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "lately on instagram", "info": "Clear the app block's own title so the heading isn't shown twice." },
+    {
+      "type": "select", "id": "icon", "label": "Heading icon",
+      "options": [ { "value": "instagram", "label": "Instagram" }, { "value": "none", "label": "None" } ],
+      "default": "instagram"
+    },
+    { "type": "text", "id": "link_label", "label": "Follow link label", "default": "follow @togaether_by_muhabbet", "info": "Links to the Instagram account in Theme settings › Social media." },
+    { "type": "select", "id": "color_scheme", "label": "Background colour", "options": [ { "value": "default", "label": "Theme default" }, { "value": "cream", "label": "Cream" }, { "value": "sand", "label": "Sand" }, { "value": "blush", "label": "Soft terracotta" }, { "value": "terracotta", "label": "Terracotta (orange)" }, { "value": "burgundy", "label": "Burgundy" }, { "value": "olive", "label": "Soft olive" } ], "default": "cream" },
+    { "type": "checkbox", "id": "tight_top", "label": "Less space above", "default": true, "info": "Sits closer to the section before it, like the memory room's Instagram row." }
+  ],
+  "blocks": [
+    { "type": "@app" }
+  ],
+  "presets": [
+    { "name": "Apps" }
+  ]
+}
+{% endschema %}
