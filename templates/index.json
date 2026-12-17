@@ -542,6 +542,22 @@
     "partners": {
       "type": "tg-logo-wall",
       "blocks": {
+        "logo_a9UmGP": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/07_volkswagen-arena.svg",
+            "name": "partner",
+            "link": ""
+          }
+        },
+        "logo_wtjpy8": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/01_koc-mezunlar-dernegi.png",
+            "name": "partner",
+            "link": ""
+          }
+        },
         "logo_wzXFVy": {
           "type": "logo",
           "settings": {
@@ -576,6 +592,8 @@
         }
       },
       "block_order": [
+        "logo_a9UmGP",
+        "logo_wtjpy8",
         "logo_wzXFVy",
         "logo_PFNkfp",
         "logo_ghz3wx",
