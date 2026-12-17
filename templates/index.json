@@ -36,7 +36,7 @@
           "settings": {
             "icon": "clock",
             "title": "pause",
-            "text": "<p>We arrive, slow down and leave the day at the door.</p>"
+            "text": "<p>we disconnect from external noise to reconnect—with ourselves and the room.</p>"
           }
         },
         "step_2": {
@@ -44,7 +44,7 @@
           "settings": {
             "icon": "sparkle",
             "title": "play",
-            "text": "<p>Light, playful prompts help everyone loosen up and feel at ease.</p>"
+            "text": "<p>light, authentic relating games bring out warmth, playfulness and genuine &nbsp;connection.</p><h3></h3>"
           }
         },
         "step_3": {
@@ -120,7 +120,7 @@
         "custom_bg": "#925b4a",
         "kicker": "about us",
         "heading": "our approach and experience",
-        "intro": "<p>Every circle follows the same gentle rhythm, so strangers can settle in and meet each other for real.</p>",
+        "intro": "<p>every circle follows a gentle rhythm so you can settle in, drop the rush and actually connect.</p>",
         "surface": false
       }
     },
