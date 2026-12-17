@@ -5,7 +5,7 @@
 {%- assign collection = section.settings.collection -%}
 <section
   id="{{ section.settings.anchor | default: 'shop' | handle }}"
-  class="section shop{% if section.settings.surface %} section--surface{% endif %}"
+  class="section shop{% render 'tg-section-scheme', scheme: section.settings.color_scheme, surface: section.settings.surface %}"
 >
   <div class="page-width">
     <div class="section-heading section-heading--split">
@@ -109,6 +109,7 @@
       "default": "shop",
       "info": "Lets menus link here with /#shop."
     },
+    { "type": "select", "id": "color_scheme", "label": "Background colour", "info": "Brand colours for this band. Theme default uses the surface checkbox.", "options": [ { "value": "default", "label": "Theme default" }, { "value": "cream", "label": "Cream" }, { "value": "sand", "label": "Sand" }, { "value": "blush", "label": "Soft terracotta" }, { "value": "terracotta", "label": "Terracotta (orange)" }, { "value": "burgundy", "label": "Burgundy" }, { "value": "olive", "label": "Soft olive" } ], "default": "default" },
     {
       "type": "checkbox",
       "id": "surface",

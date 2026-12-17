@@ -9,7 +9,7 @@
 
 <section
   id="{{ section.settings.anchor | default: 'memory-room' | handle }}"
-  class="section memory-room"
+  class="section memory-room{% render 'tg-section-scheme', scheme: section.settings.color_scheme %}"
 >
   <div class="page-width">
     <div class="section-heading">
@@ -154,6 +154,7 @@
       "label": "Anchor id",
       "default": "memory-room"
     },
+    { "type": "select", "id": "color_scheme", "label": "Background colour", "info": "Brand colours for this band. Theme default uses the surface checkbox.", "options": [ { "value": "default", "label": "Theme default" }, { "value": "cream", "label": "Cream" }, { "value": "sand", "label": "Sand" }, { "value": "blush", "label": "Soft terracotta" }, { "value": "terracotta", "label": "Terracotta (orange)" }, { "value": "burgundy", "label": "Burgundy" }, { "value": "olive", "label": "Soft olive" } ], "default": "default" },
     {
       "type": "text",
       "id": "kicker",

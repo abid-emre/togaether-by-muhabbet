@@ -160,7 +160,17 @@
       {%- endif -%}
     </dl>
 
-    <a class="btn {% if is_full %}btn-secondary{% else %}btn-primary{% endif %} experience-card__cta" href="{{ url | default: '#contact' }}">
+    {%- comment -%} Without its own experience page, the card opens the apply form with this experience picked. {%- endcomment -%}
+    {%- if url != blank -%}
+      {%- assign cta_url = url -%}
+    {%- else -%}
+      {%- assign cta_url = routes.root_url | append: '?experience=' | append: entry.system.handle | append: '#apply' -%}
+    {%- endif -%}
+    <a
+      class="btn {% if is_full %}btn-secondary{% else %}btn-primary{% endif %} experience-card__cta"
+      href="{{ cta_url }}"
+      {% if url == blank %}data-apply-experience="{{ entry.system.handle | escape }}"{% endif %}
+    >
       {%- if is_full -%}
         {{ 'sections.calendar.join_waitlist' | t }}
       {%- else -%}

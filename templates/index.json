@@ -20,7 +20,7 @@
         "heading_line_2": "leave connected.",
         "text": "<p>Small, hosted circles where strangers pause, play, share and gather.</p>",
         "button_1_label": "apply to join",
-        "button_1_link": "/#calendar",
+        "button_1_link": "/#apply",
         "button_2_label": "see the calendar",
         "button_2_link": "/#calendar",
         "button_3_label": "our approach",
@@ -116,10 +116,11 @@
       ],
       "settings": {
         "anchor": "approach",
-        "kicker": "our approach",
+        "kicker": "about us",
         "heading": "our approach and experience",
         "intro": "<p>Every circle follows the same gentle rhythm, so strangers can settle in and meet each other for real.</p>",
-        "surface": false
+        "surface": false,
+        "color_scheme": "blush"
       }
     },
     "memory_room": {
@@ -307,7 +308,8 @@
         "autoplay_seconds": 4.5,
         "per_view": 3,
         "instagram_heading": "lately on instagram",
-        "instagram_label": "follow @togaether_by_muhabbet"
+        "instagram_label": "follow @togaether_by_muhabbet",
+        "color_scheme": "cream"
       }
     },
     "stats": {
@@ -376,7 +378,8 @@
         "kicker": "until today",
         "heading": "what we have gathered so far.",
         "count_up": true,
-        "surface": true
+        "surface": true,
+        "color_scheme": "burgundy"
       }
     },
     "17967383555a7f362c": {
@@ -415,7 +418,8 @@
         "note": "",
         "default_tab": "all",
         "max_past": 8,
-        "surface": false
+        "surface": false,
+        "color_scheme": "sand"
       }
     },
     "faq": {
@@ -478,7 +482,8 @@
         "heading": "what to expect at your first circle.",
         "box_title": "why we ask you to apply",
         "box_text": "<p>Each circle is small and carefully balanced. A short application helps us bring together people who will feel at home with each other.</p>",
-        "surface": false
+        "surface": false,
+        "color_scheme": "cream"
       }
     },
     "host": {
@@ -493,7 +498,8 @@
         "surface": true,
         "button_label": "become a host",
         "form_intro": "<p>Tell us a little about yourself and why you'd like to host a circle.</p>",
-        "success_message": "Thank you. We'll be in touch soon."
+        "success_message": "Thank you. We'll be in touch soon.",
+        "color_scheme": "terracotta"
       }
     },
     "testimonials": {
@@ -506,7 +512,9 @@
         "surface": false,
         "button_label": "share your experience",
         "form_intro": "<p>We'd love to hear how your circle felt. If you'd like a photo next to your words, reply to our email with it.</p>",
-        "success_message": "Thank you for sharing. We'll read it with care."
+        "success_message": "Thank you for sharing. We'll read it with care.",
+        "color_scheme": "blush",
+        "card_frame": "white"
       }
     },
     "partners": {
@@ -638,7 +646,9 @@
         "heading": "the spaces and teams that trust us.",
         "text": "",
         "muted": true,
-        "surface": true
+        "surface": true,
+        "color_scheme": "sand",
+        "logo_style": "uniform"
       }
     },
     "shop": {
@@ -653,7 +663,8 @@
         "link_label": "see all",
         "link": "",
         "anchor": "shop",
-        "surface": false
+        "surface": false,
+        "color_scheme": "cream"
       }
     },
     "contact": {
@@ -669,7 +680,22 @@
         "corporate_heading": "where corporate culture meets genuine connection",
         "corporate_text": "<p>Bring a hosted circle to your team, offsite or event.</p>",
         "corporate_button": "start the conversation",
-        "corporate_success": "Thank you. We'll reply within a few days."
+        "corporate_success": "Thank you. We'll reply within a few days.",
+        "color_scheme": "burgundy"
+      }
+    },
+    "apply": {
+      "type": "tg-apply",
+      "settings": {
+        "anchor": "apply",
+        "color_scheme": "blush",
+        "kicker": "apply to join",
+        "heading": "save your seat in a circle.",
+        "intro": "<p>Pick the experience you'd like to join and tell us a little about yourself. We reply to every application by email.</p>",
+        "button_label": "send my application",
+        "default_phone_code": "+90",
+        "show_message": true,
+        "success_message": "Thank you for applying. We'll reply by email within a few days."
       }
     }
   },
@@ -680,6 +706,7 @@
     "memory_room",
     "17967383555a7f362c",
     "calendar",
+    "apply",
     "faq",
     "host",
     "testimonials",
