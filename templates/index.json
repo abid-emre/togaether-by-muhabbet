@@ -566,22 +566,6 @@
             "link": ""
           }
         },
-        "logo_FMDb7B": {
-          "type": "logo",
-          "settings": {
-            "image": "shopify://shop_images/the._tech_natiion.png",
-            "name": "partner",
-            "link": ""
-          }
-        },
-        "logo_P7agKw": {
-          "type": "logo",
-          "settings": {
-            "image": "shopify://shop_images/codeway.png",
-            "name": "partner",
-            "link": ""
-          }
-        },
         "logo_6dUENy": {
           "type": "logo",
           "settings": {
@@ -675,8 +659,6 @@
         "logo_AmVULy",
         "logo_DBMrJF",
         "logo_6jy8iV",
-        "logo_FMDb7B",
-        "logo_P7agKw",
         "logo_6dUENy",
         "logo_Ji6eJc",
         "logo_aXYnUT",
