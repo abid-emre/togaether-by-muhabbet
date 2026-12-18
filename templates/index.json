@@ -545,7 +545,7 @@
         "logo_AmVULy": {
           "type": "logo",
           "settings": {
-            "image": "shopify://shop_images/The_Tech_Nation_logo_in_burgundy.png",
+            "image": "shopify://shop_images/the-tech-nation.png",
             "name": "partner",
             "link": ""
           }
@@ -553,7 +553,7 @@
         "logo_DBMrJF": {
           "type": "logo",
           "settings": {
-            "image": "shopify://shop_images/Solid_brown_Codeway_fox_logo.png",
+            "image": "shopify://shop_images/codeway.svg",
             "name": "partner",
             "link": ""
           }
