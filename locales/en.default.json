@@ -43,7 +43,8 @@
       "hint": "hover a photo for its caption",
       "previous": "Previous photo",
       "next": "Next photo",
-      "view_post": "View on Instagram"
+      "view_post": "View on Instagram",
+      "watch_video": "Watch on YouTube"
     },
     "calendar": {
       "filter_time": "Show",
