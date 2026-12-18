@@ -1,10 +1,43 @@
 {%- comment -%}
   Memory room: an edge-to-edge photo carousel that slides by itself, with
-  captions on hover, followed by a row of Instagram tiles (no live feed).
+  captions on hover, followed by a row of Instagram tiles (no live feed) and
+  a "social" row: a featured YouTube video beside cards for WhatsApp, LinkedIn
+  and the YouTube channel. Each card shows only when its link is filled in
+  under Theme settings › Social media.
 {%- endcomment -%}
 {%- liquid
   assign slides = section.blocks | where: 'type', 'slide'
   assign tiles = section.blocks | where: 'type', 'ig_tile'
+
+  # Pull the video id out of any common YouTube link (watch?v=, youtu.be/,
+  # /shorts/, /embed/, /live/) so its thumbnail shows without an upload.
+  assign video_url = section.settings.video_url | strip
+  assign video_id = ''
+  if video_url contains 'v='
+    assign video_id = video_url | split: 'v=' | last | split: '&' | first
+  elsif video_url contains 'youtu.be/'
+    assign video_id = video_url | split: 'youtu.be/' | last
+  elsif video_url contains '/shorts/'
+    assign video_id = video_url | split: '/shorts/' | last
+  elsif video_url contains '/embed/'
+    assign video_id = video_url | split: '/embed/' | last
+  elsif video_url contains '/live/'
+    assign video_id = video_url | split: '/live/' | last
+  endif
+  assign video_id = video_id | split: '?' | first | split: '/' | first | split: '#' | first
+  assign video_link = video_url | default: settings.social_youtube_link
+
+  assign show_video = false
+  if section.settings.video_image != blank or video_id != blank
+    assign show_video = true
+  endif
+  assign show_social = false
+  if show_video or settings.social_whatsapp_link != blank or settings.social_linkedin_link != blank or settings.social_youtube_link != blank
+    assign show_social = true
+  endif
+  if section.settings.show_social == false
+    assign show_social = false
+  endif
 -%}
 
 <section
@@ -139,6 +172,108 @@
       </ul>
     </div>
   {%- endif -%}
+
+  {%- if show_social -%}
+    <div class="page-width memory-room__instagram memory-room__social">
+      <div class="memory-room__instagram-header">
+        <span class="memory-room__instagram-title">
+          {% render 'tg-icon', icon: 'social' %}
+          {{ section.settings.social_heading | escape }}
+        </span>
+      </div>
+      <div class="social-row{% unless show_video %} social-row--no-video{% endunless %}">
+        {%- if show_video -%}
+          {%- if video_link != blank -%}
+            <a class="social-video" href="{{ video_link }}" target="_blank" rel="noopener">
+          {%- else -%}
+            <div class="social-video">
+          {%- endif -%}
+            {%- if section.settings.video_image != blank -%}
+              {{
+                section.settings.video_image
+                | image_url: width: 1200
+                | image_tag:
+                  alt: section.settings.video_title,
+                  loading: 'lazy',
+                  widths: '480, 720, 960, 1200',
+                  sizes: '(min-width: 990px) 60vw, 100vw'
+              }}
+            {%- else -%}
+              {%- # theme-check-disable RemoteAsset -%}
+              <img
+                src="https://i.ytimg.com/vi/{{ video_id | url_encode }}/hqdefault.jpg"
+                alt="{{ section.settings.video_title | escape }}"
+                width="480" height="360" loading="lazy"
+              >
+            {%- endif -%}
+            <span class="social-video__play">{% render 'tg-icon', icon: 'play' %}</span>
+            {%- if section.settings.video_title != blank -%}
+              <span class="social-video__title">{{ section.settings.video_title | escape }}</span>
+            {%- endif -%}
+            {%- if section.settings.video_duration != blank -%}
+              <span class="social-video__duration">{{ section.settings.video_duration | escape }}</span>
+            {%- endif -%}
+            {%- if video_link != blank -%}
+              <span class="visually-hidden">{{ 'sections.memory_room.watch_video' | t }}</span>
+            {%- endif -%}
+          {%- if video_link != blank -%}
+            </a>
+          {%- else -%}
+            </div>
+          {%- endif -%}
+        {%- endif -%}
+
+        <ul class="social-cards" role="list">
+          {%- if settings.social_whatsapp_link != blank -%}
+            <li>
+              <a class="social-card" href="{{ settings.social_whatsapp_link }}" target="_blank" rel="noopener">
+                <span class="social-card__icon">{% render 'tg-icon', icon: 'whatsapp' %}</span>
+                <span class="social-card__text">
+                  <span class="social-card__name">{{ section.settings.whatsapp_heading | escape }}</span>
+                  {%- if section.settings.whatsapp_text != blank -%}
+                    <span class="social-card__desc">{{ section.settings.whatsapp_text | escape }}</span>
+                  {%- endif -%}
+                </span>
+                <span class="social-card__arrow">{% render 'tg-icon', icon: 'arrow-up-right' %}</span>
+              </a>
+            </li>
+          {%- endif -%}
+          {%- if settings.social_linkedin_link != blank -%}
+            <li>
+              <a class="social-card" href="{{ settings.social_linkedin_link }}" target="_blank" rel="noopener">
+                <span class="social-card__icon">{% render 'tg-icon', icon: 'linkedin' %}</span>
+                <span class="social-card__text">
+                  <span class="social-card__name">{{ section.settings.linkedin_heading | escape }}</span>
+                  {%- if section.settings.linkedin_text != blank -%}
+                    <span class="social-card__desc">{{ section.settings.linkedin_text | escape }}</span>
+                  {%- endif -%}
+                </span>
+                <span class="social-card__arrow">{% render 'tg-icon', icon: 'arrow-up-right' %}</span>
+              </a>
+            </li>
+          {%- endif -%}
+          {%- if settings.social_youtube_link != blank -%}
+            <li>
+              <a class="social-card" href="{{ settings.social_youtube_link }}" target="_blank" rel="noopener">
+                <span class="social-card__icon">{% render 'tg-icon', icon: 'youtube' %}</span>
+                <span class="social-card__text">
+                  <span class="social-card__name">{{ section.settings.youtube_heading | escape }}</span>
+                  {%- if section.settings.youtube_text != blank -%}
+                    <span class="social-card__desc">{{ section.settings.youtube_text | escape }}</span>
+                  {%- endif -%}
+                </span>
+                {%- if section.settings.youtube_button != blank -%}
+                  <span class="btn btn-solid social-card__btn">{{ section.settings.youtube_button | escape }}</span>
+                {%- else -%}
+                  <span class="social-card__arrow">{% render 'tg-icon', icon: 'arrow-up-right' %}</span>
+                {%- endif -%}
+              </a>
+            </li>
+          {%- endif -%}
+        </ul>
+      </div>
+    </div>
+  {%- endif -%}
 </section>
 
 <script src="{{ 'tg-carousel.js' | asset_url }}" defer="defer"></script>
@@ -215,6 +350,90 @@
       "label": "Follow link label",
       "default": "follow @togaether_by_muhabbet",
       "info": "Links to the Instagram account in Theme settings › Social media."
+    },
+    {
+      "type": "header",
+      "content": "Social row"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_social",
+      "label": "Show social row",
+      "default": true,
+      "info": "Each card appears only when its link is filled in under Theme settings › Social media."
+    },
+    {
+      "type": "text",
+      "id": "social_heading",
+      "label": "Heading",
+      "default": "social"
+    },
+    {
+      "type": "url",
+      "id": "video_url",
+      "label": "Featured YouTube video link",
+      "info": "Paste a video link. Its thumbnail is used automatically unless you pick an image below."
+    },
+    {
+      "type": "image_picker",
+      "id": "video_image",
+      "label": "Custom thumbnail",
+      "info": "Optional. 16:9 works best."
+    },
+    {
+      "type": "text",
+      "id": "video_title",
+      "label": "Video title",
+      "info": "Shown over the thumbnail and used as its alt text."
+    },
+    {
+      "type": "text",
+      "id": "video_duration",
+      "label": "Video length",
+      "placeholder": "4:12"
+    },
+    {
+      "type": "text",
+      "id": "whatsapp_heading",
+      "label": "WhatsApp title",
+      "default": "whatsapp community"
+    },
+    {
+      "type": "text",
+      "id": "whatsapp_text",
+      "label": "WhatsApp text",
+      "default": "Hear about new experiences first."
+    },
+    {
+      "type": "text",
+      "id": "linkedin_heading",
+      "label": "LinkedIn title",
+      "default": "linkedin"
+    },
+    {
+      "type": "text",
+      "id": "linkedin_text",
+      "label": "LinkedIn text",
+      "default": "For teams and corporate gatherings."
+    },
+    {
+      "type": "text",
+      "id": "youtube_heading",
+      "label": "YouTube title",
+      "default": "youtube channel"
+    },
+    {
+      "type": "text",
+      "id": "youtube_text",
+      "label": "YouTube text",
+      "default": "Stories from every long table."
+    },
+    {
+      "type": "text",
+      "id": "youtube_button",
+      "label": "YouTube button label",
+      "default": "subscribe",
+      "info": "Leave empty to show an arrow instead."
     }
   ],
   "blocks": [
