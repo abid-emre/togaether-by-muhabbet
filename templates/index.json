@@ -382,7 +382,19 @@
         "autoplay_seconds": 4.5,
         "per_view": 3,
         "instagram_heading": "lately on instagram",
-        "instagram_label": "follow @togaether_by_muhabbet"
+        "instagram_label": "follow @togaether_by_muhabbet",
+        "show_social": true,
+        "social_heading": "social",
+        "video_url": "https://youtu.be/qIIlj7VZtSo",
+        "video_title": "",
+        "video_duration": "",
+        "whatsapp_heading": "whatsapp community",
+        "whatsapp_text": "Hear about new experiences first.",
+        "linkedin_heading": "linkedin",
+        "linkedin_text": "For teams and corporate gatherings.",
+        "youtube_heading": "youtube channel",
+        "youtube_text": "Stories from every long table.",
+        "youtube_button": "subscribe"
       }
     },
     "17967383555a7f362c": {

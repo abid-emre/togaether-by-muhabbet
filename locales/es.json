@@ -43,7 +43,8 @@
       "hint": "pasa el cursor sobre una foto para ver su descripción",
       "previous": "Foto anterior",
       "next": "Foto siguiente",
-      "view_post": "Ver en Instagram"
+      "view_post": "Ver en Instagram",
+      "watch_video": "Ver en YouTube"
     },
     "calendar": {
       "filter_time": "Mostrar",
