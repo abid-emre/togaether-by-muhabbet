@@ -78,6 +78,8 @@ dialog.dialog::backdrop { background: color-mix(in srgb, var(--color-neutral-900
   overflow: hidden;
 }
 .hero--medium { min-height: 56vh; }
+/* Full screen: fill the visible window below the header. svh keeps the height
+   steady on phones while the browser toolbar shows and hides; vh is the fallback. */
 .hero--full { min-height: calc(100vh - var(--header-height)); min-height: calc(100svh - var(--header-height)); }
 .hero__media { position: absolute; inset: 0; }
 .hero__media::after {
